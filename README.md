@@ -19,6 +19,7 @@ O Quiz Interativo Multijogador permite criar salas para jogar com outras pessoas
 ### O que já está disponível
 
 - Salas com convite, nickname, lobby em tempo real e início controlado pelo mestre.
+- Criação de sala com login Google; entrada por convite continua sem conta.
 - Avatares: 12 opções de escolha para cada jogador, exibidas no lobby, no pódio e no ranking.
 - Perguntas com cronômetro autoritativo no servidor, pontuação e ranking final.
 - Dez categorias: animes, ciências, esportes, filmes, games, geografia, história, música, séries e super nerd.
@@ -44,6 +45,7 @@ O código é organizado por responsabilidade, com nomes de pastas, arquivos e fu
 
 ```text
 src/
+  auth/         sessão de conta no cliente
   components/   telas e componentes de interface
   config/       apresentação, categorias e ranking
   game/         hook da sessão de partida
@@ -53,6 +55,7 @@ src/
   styles/       tokens, base, layout, telas e responsivo
   types.ts      contratos do cliente
 server/
+  auth/         OAuth Google, sessões e rotas de conta
   http/         rotas HTTP
   rooms/        runtime de salas, timers e fila
   socket/       handlers de sala e de partida
@@ -85,6 +88,24 @@ npm run dev
 ```
 
 Configure a mesma `REDIS_URL` em todas as instâncias para compartilhar partidas e eventos. Com polling, o proxy ou load balancer deve manter afinidade de conexão; clientes WebSocket podem ser distribuídos diretamente.
+
+## Login com Google
+
+Criar sala exige uma conta Google. Entrar por convite continua sem login. A sessão do mestre fica em um cookie `HttpOnly` e os usuários/sessões são persistidos no Postgres; as salas continuam efêmeras.
+
+**Requisitos:** um banco Postgres e um OAuth Client do Google.
+
+1. No Google Cloud Console, configure a tela de consentimento e crie um OAuth Client do tipo **Web**.
+2. Cadastre a redirect URI exata do servidor: `http://localhost:3000/auth/google/callback` (em produção, o domínio real).
+3. Se a tela de consentimento estiver em modo de teste, adicione seu e-mail em **Test users**.
+4. Copie `.env.example` para `.env` e preencha `DATABASE_URL`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REDIRECT_URI` e `APP_URL`.
+5. Suba um Postgres local, se necessário:
+
+```powershell
+docker run --name quiz-postgres -e POSTGRES_PASSWORD=quiz -e POSTGRES_DB=quiz -p 5432:5432 -d postgres:16-alpine
+```
+
+As tabelas `users` e `sessions` são criadas automaticamente na inicialização. Sem as variáveis de login, o app continua abrindo, mas a criação de sala fica bloqueada com aviso de login indisponível.
 
 ## Configurações e limites
 
