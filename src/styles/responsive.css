@@ -53,6 +53,10 @@
   .theme-option { width: 38px; height: 38px; }
   .settings-toggle { min-height: 38px; padding: 0 11px; }
   .settings-toggle span { display: none; }
+  .account-name { display: none; }
+  .account-button { padding: 4px; }
+  .account-login span { display: none; }
+  .account-login { padding: 0 10px; }
   .entry-modal { padding: 28px 22px; }
   .config-page-heading { padding-bottom: 22px; }
   .config-page-heading h1 { font-size: 32px; }

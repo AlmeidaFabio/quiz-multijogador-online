@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { PresentationTheme } from './types.ts';
+import { useAuth } from './auth/useAuth.ts';
 import { Alerts } from './components/Alerts.tsx';
 import { AppHeader } from './components/AppHeader.tsx';
 import { CountdownPage } from './components/CountdownPage.tsx';
@@ -17,8 +18,22 @@ import { usePresentationSettings } from './hooks/usePresentationSettings.ts';
 export default function App() {
   const presentation = usePresentationSettings();
   const game = useQuizSession(presentation.playSound);
+  const auth = useAuth();
   const [isEntryModalOpen, setIsEntryModalOpen] = useState(false);
   const [isThemeMenuOpen, setIsThemeMenuOpen] = useState(false);
+  const [authError, setAuthError] = useState('');
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const errorCode = params.get('authError');
+    if (!errorCode) return;
+    setAuthError(errorCode === 'state'
+      ? 'A sessão de login expirou. Tente entrar novamente.'
+      : 'Não foi possível concluir o login com Google.');
+    params.delete('authError');
+    const query = params.toString();
+    window.history.replaceState({}, '', `${window.location.pathname}${query ? `?${query}` : ''}`);
+  }, []);
 
   useEffect(() => {
     if (!isEntryModalOpen) return;
@@ -40,7 +55,22 @@ export default function App() {
 
   function handleEntryContinue() {
     setIsEntryModalOpen(false);
+    setAuthError('');
     game.startConfiguration();
+  }
+
+  function handleStart() {
+    setAuthError('');
+    if (auth.user) {
+      game.startConfiguration();
+      return;
+    }
+    setIsEntryModalOpen(true);
+  }
+
+  function handleLogin() {
+    setAuthError('');
+    auth.login('/');
   }
 
   function handleSelectTheme(theme: PresentationTheme) {
@@ -55,27 +85,38 @@ export default function App() {
         soundEnabled={presentation.settings.soundEnabled}
         motionEnabled={presentation.settings.motionEnabled}
         isThemeMenuOpen={isThemeMenuOpen}
+        authUser={auth.user}
+        authEnabled={auth.enabled}
         onGoHome={game.backHome}
         onToggleThemeMenu={() => setIsThemeMenuOpen((open) => !open)}
         onSelectTheme={handleSelectTheme}
         onToggleSound={presentation.toggleSound}
         onToggleMotion={presentation.toggleMotion}
+        onLogin={handleLogin}
+        onLogout={() => void auth.logout()}
       />
 
       <section className="content">
-        <Alerts error={game.error} notice={game.notice} />
+        <Alerts error={game.error || authError} notice={game.notice} />
 
         {game.stage === 'home' && (
           <LandingPage
             totalQuestions={game.totalQuestions}
             categoryCount={game.config?.categories.length ?? 0}
             maxPlayers={game.config?.limits.maxPlayersPerRoom ?? 500}
-            onStart={() => setIsEntryModalOpen(true)}
+            onStart={handleStart}
           />
         )}
 
         {isEntryModalOpen && game.stage === 'home' && (
-          <EntryModal onClose={() => setIsEntryModalOpen(false)} onContinue={handleEntryContinue} />
+          <EntryModal
+            user={auth.user}
+            authEnabled={auth.enabled}
+            authLoading={auth.isLoading}
+            onClose={() => setIsEntryModalOpen(false)}
+            onLogin={handleLogin}
+            onContinue={handleEntryContinue}
+          />
         )}
 
         {game.stage === 'configuring' && (

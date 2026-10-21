@@ -1,5 +1,7 @@
 import { THEME_OPTIONS } from '../config/presentation.ts';
+import type { AuthUser } from '../auth/useAuth.ts';
 import type { PresentationTheme } from '../types.ts';
+import { AccountMenu } from './AccountMenu.tsx';
 import { MotionIcon, SoundIcon, ThemeIcon } from './icons.tsx';
 
 type AppHeaderProps = {
@@ -7,11 +9,15 @@ type AppHeaderProps = {
   soundEnabled: boolean;
   motionEnabled: boolean;
   isThemeMenuOpen: boolean;
+  authUser: AuthUser | null;
+  authEnabled: boolean;
   onGoHome: () => void;
   onToggleThemeMenu: () => void;
   onSelectTheme: (theme: PresentationTheme) => void;
   onToggleSound: () => void;
   onToggleMotion: () => void;
+  onLogin: () => void;
+  onLogout: () => void;
 };
 
 export function AppHeader({
@@ -19,11 +25,15 @@ export function AppHeader({
   soundEnabled,
   motionEnabled,
   isThemeMenuOpen,
+  authUser,
+  authEnabled,
   onGoHome,
   onToggleThemeMenu,
   onSelectTheme,
   onToggleSound,
-  onToggleMotion
+  onToggleMotion,
+  onLogin,
+  onLogout
 }: AppHeaderProps) {
   return (
     <header className="topbar">
@@ -32,6 +42,7 @@ export function AppHeader({
         <span>Quem Sabe Mais</span>
       </button>
       <div className="topbar-actions">
+        <AccountMenu user={authUser} authEnabled={authEnabled} onLogin={onLogin} onLogout={onLogout} />
         <div className="presentation-controls" aria-label="Tema da interface">
           <button
             type="button"

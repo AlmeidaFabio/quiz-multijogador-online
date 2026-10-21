@@ -98,6 +98,86 @@
 .settings-toggle[aria-pressed='false'] { color: var(--muted); }
 .settings-toggle[aria-pressed='false'] svg { color: var(--muted); }
 
+.account-menu-wrap { position: relative; }
+.account-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 4px 12px 4px 4px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 700;
+  transition: border-color 0.18s ease;
+}
+.account-button:hover { border-color: var(--option-hover-border); }
+.account-avatar {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+  background: linear-gradient(135deg, var(--accent), var(--accent-3));
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+.account-name { max-width: 110px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.account-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 60;
+  min-width: 220px;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel-solid);
+  box-shadow: 0 18px 40px var(--shadow);
+}
+.account-menu-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 4px;
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--line);
+}
+.account-menu-header strong { font-size: 12px; }
+.account-menu-header span { color: var(--muted); font-size: 10px; overflow-wrap: anywhere; }
+.account-menu button {
+  width: 100%;
+  padding: 9px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--wrong-text);
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+}
+.account-menu button:hover { background: var(--wrong-bg); }
+.account-login {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 700;
+}
+.account-login svg { width: 16px; height: 16px; color: var(--accent-3); }
+.account-login:hover { border-color: var(--option-hover-border); }
+
 
 /* ============================================================
    Conteúdo e tipografia auxiliar

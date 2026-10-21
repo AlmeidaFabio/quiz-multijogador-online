@@ -150,7 +150,7 @@ export function SetupPage({
             <button className="button button-secondary" type="button" onClick={onDismissQueue}>Agora não</button>
           </div>
         </div>}
-        <p className="setup-footnote">Até {config?.limits.maxPlayersPerRoom ?? 500} pessoas · Sem cadastro</p>
+        <p className="setup-footnote">Até {config?.limits.maxPlayersPerRoom ?? 500} pessoas · Login necessário para criar</p>
       </form>
     </div>
   );
