@@ -85,6 +85,15 @@ export default function App() {
     auth.login('/');
   }
 
+  async function handleLogout() {
+    const loggedOut = await auth.logout();
+    if (loggedOut) {
+      window.location.assign('/');
+      return;
+    }
+    setAuthError('Não foi possível sair da conta. Tente novamente.');
+  }
+
   function handleSelectTheme(theme: PresentationTheme) {
     presentation.selectTheme(theme);
     setIsThemeMenuOpen(false);
@@ -105,7 +114,7 @@ export default function App() {
         onToggleSound={presentation.toggleSound}
         onToggleMotion={presentation.toggleMotion}
         onLogin={handleLogin}
-        onLogout={() => void auth.logout()}
+        onLogout={() => void handleLogout()}
       />
 
       <section className="content">

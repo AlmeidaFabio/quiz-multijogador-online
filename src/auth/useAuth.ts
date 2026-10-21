@@ -41,17 +41,18 @@ export function useAuth() {
     window.location.assign(`/auth/google?returnTo=${encodeURIComponent(returnTo)}`);
   }, []);
 
-  const logout = useCallback(async () => {
+  const logout = useCallback(async (): Promise<boolean> => {
     try {
       const response = await fetch('/api/auth/logout', { method: 'POST' });
       if (response.ok) {
         setState((current) => ({ ...current, user: null }));
-        return;
+        return true;
       }
     } catch {
       // Mantém o usuário atual e tenta restaurar o estado real abaixo.
     }
     await refresh();
+    return false;
   }, [refresh]);
 
   return { ...state, refresh, login, logout };
