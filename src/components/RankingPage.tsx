@@ -1,6 +1,5 @@
 import type { CSSProperties } from 'react';
 import { CONFETTI_PIECES } from '../config/ranking.ts';
-import { avatarEmoji, avatarStyle } from '../lib/avatar.ts';
 import type { RankingRow, RoomState } from '../types.ts';
 import { PlayerAvatar } from './PlayerAvatar.tsx';
 
@@ -51,7 +50,7 @@ export function RankingPage({ ranking, playerId, isMaster, room, onEndGame }: Ra
             <div className={`podium-player podium-${player.position}`} key={player.id}>
               <div className="podium-persona">
                 {player.position === 1 && <span className="podium-crown" aria-hidden="true">♛</span>}
-                <span className="podium-avatar" style={avatarStyle(player.avatar)} aria-hidden="true">{avatarEmoji(player.avatar)}</span>
+                <PlayerAvatar avatar={player.avatar} size="lg" className="podium-avatar" />
                 <strong className="podium-nickname">{player.nickname}{player.id === playerId && <small>Você</small>}</strong>
                 <span className="podium-points">{player.points}<small>pts</small></span>
               </div>

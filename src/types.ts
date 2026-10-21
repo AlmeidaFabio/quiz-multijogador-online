@@ -1,4 +1,4 @@
-import type { AvatarId } from '../shared/avatars.ts';
+import type { AvatarValue } from '../shared/avatars.ts';
 
 export type Stage =
   | 'home'
@@ -97,5 +97,5 @@ export type RoomCreationRequest = {
   questionCount: number;
   timePerQuestionSeconds: number;
   nickname: string;
-  avatar: AvatarId;
+  avatar: AvatarValue;
 };

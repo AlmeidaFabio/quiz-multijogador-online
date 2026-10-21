@@ -1,6 +1,6 @@
 import { randomBytes, randomInt, randomUUID, timingSafeEqual } from 'node:crypto';
-import { defaultAvatarId, isAvatarId } from '../shared/avatars.ts';
-import type { AvatarId } from '../shared/avatars.ts';
+import { defaultAvatarId, isAvatarValue } from '../shared/avatars.ts';
+import type { AvatarValue } from '../shared/avatars.ts';
 import { roomConfig } from './config.ts';
 import { hasDisallowedNicknameContent } from './nickname-moderation.ts';
 import { questionBank } from './questions.ts';
@@ -42,7 +42,7 @@ export function deserializeRoom(serialized: string): Room {
       player.id,
       {
         ...player,
-        avatar: isAvatarId(player.avatar) ? player.avatar : defaultAvatarId(player.id),
+        avatar: isAvatarValue(player.avatar) ? player.avatar : defaultAvatarId(player.id),
         answeredQuestions: new Set(player.answeredQuestions),
         disconnectTimer: null
       }
@@ -84,7 +84,7 @@ export function validateRoomCreationInput(input: unknown): asserts input is {
   questionCount: number;
   timePerQuestionSeconds: number;
   nickname: string;
-  avatar?: AvatarId;
+  avatar?: AvatarValue;
 } {
   if (!isRecord(input)) {
     throw new Error('As configurações da partida são inválidas.');
@@ -107,7 +107,7 @@ export function validateRoomCreationInput(input: unknown): asserts input is {
     throw new Error(`As categorias selecionadas têm apenas ${pool.length} perguntas disponíveis.`);
   }
   validateNickname(nickname);
-  if (avatar !== undefined && !isAvatarId(avatar)) {
+  if (avatar !== undefined && !isAvatarValue(avatar)) {
     throw new Error('Escolha um avatar válido.');
   }
 }
@@ -162,11 +162,11 @@ export function createRoom(input: unknown, creatorIp = 'unknown', enforceLocalIp
   return { room, player };
 }
 
-export function resolveAvatar(value: unknown, seed: string): AvatarId {
+export function resolveAvatar(value: unknown, seed: string): AvatarValue {
   if (value === undefined || value === null || value === '') {
     return defaultAvatarId(seed);
   }
-  if (!isAvatarId(value)) {
+  if (!isAvatarValue(value)) {
     throw new Error('Escolha um avatar válido.');
   }
   return value;

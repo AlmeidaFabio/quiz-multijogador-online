@@ -1,16 +1,17 @@
 import type { FormEvent } from 'react';
-import type { AvatarId } from '../../shared/avatars.ts';
+import type { AvatarValue } from '../../shared/avatars.ts';
 import { AvatarPicker } from './AvatarPicker.tsx';
 
 type JoinPageProps = {
   nickname: string;
-  avatar: AvatarId;
+  avatar: AvatarValue;
   onNicknameChange: (value: string) => void;
-  onAvatarChange: (avatar: AvatarId) => void;
+  onAvatarChange: (avatar: AvatarValue) => void;
+  accountPhotoUrl?: string | null;
   onSubmit: (event: FormEvent<HTMLFormElement>) => void;
 };
 
-export function JoinPage({ nickname, avatar, onNicknameChange, onAvatarChange, onSubmit }: JoinPageProps) {
+export function JoinPage({ nickname, avatar, onNicknameChange, onAvatarChange, accountPhotoUrl, onSubmit }: JoinPageProps) {
   return (
     <div className="center-panel">
       <div className="card join-card">
@@ -19,7 +20,7 @@ export function JoinPage({ nickname, avatar, onNicknameChange, onAvatarChange, o
         <p className="muted">Escolha como a turma vai chamar você.</p>
         <form onSubmit={onSubmit}>
           <span className="field-label" id="join-avatar-label">Escolha seu avatar</span>
-          <AvatarPicker value={avatar} onChange={onAvatarChange} labelId="join-avatar-label" />
+          <AvatarPicker value={avatar} onChange={onAvatarChange} labelId="join-avatar-label" photoUrl={accountPhotoUrl} />
           <label className="field-label" htmlFor="join-nickname">Seu nickname</label>
           <input
             id="join-nickname"

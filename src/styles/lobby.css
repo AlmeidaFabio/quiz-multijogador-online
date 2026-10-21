@@ -142,6 +142,10 @@
   box-shadow: 0 4px 10px var(--shadow);
 }
 .avatar-choice > span { filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.25)); }
+.avatar-photo { overflow: hidden; background: var(--panel-strong); }
+.avatar-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.avatar-choice-photo { padding: 0; overflow: hidden; background: var(--panel-strong); }
+.avatar-choice-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .player-name {
   flex: 1;
   min-width: 0;

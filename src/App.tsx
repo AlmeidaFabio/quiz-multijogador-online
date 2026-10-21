@@ -58,6 +58,12 @@ export default function App() {
     return () => window.removeEventListener('keydown', closeOnEscape);
   }, [isThemeMenuOpen]);
 
+  useEffect(() => {
+    if (auth.user?.avatarUrl) {
+      game.applyAccountAvatar(auth.user.avatarUrl);
+    }
+  }, [auth.user?.avatarUrl, game.applyAccountAvatar]);
+
   function beginConfiguration() {
     if (auth.user && !game.nickname.trim()) {
       game.setNickname(nicknameFromAccount(auth.user.name));
@@ -147,6 +153,7 @@ export default function App() {
             onNicknameChange={game.setNickname}
             avatar={game.avatar}
             onAvatarChange={game.changeAvatar}
+            accountPhotoUrl={auth.user?.avatarUrl ?? null}
             categories={game.categories}
             onToggleCategory={game.toggleCategory}
             questionCount={game.questionCount}
@@ -172,6 +179,7 @@ export default function App() {
             avatar={game.avatar}
             onNicknameChange={game.setNickname}
             onAvatarChange={game.changeAvatar}
+            accountPhotoUrl={auth.user?.avatarUrl ?? null}
             onSubmit={game.joinGame}
           />
         )}

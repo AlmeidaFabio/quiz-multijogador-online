@@ -1,5 +1,5 @@
 import type { FormEvent } from 'react';
-import type { AvatarId } from '../../shared/avatars.ts';
+import type { AvatarValue } from '../../shared/avatars.ts';
 import { categoryIcon } from '../config/categories.ts';
 import type { GameConfig } from '../types.ts';
 import { AvatarPicker } from './AvatarPicker.tsx';
@@ -8,8 +8,9 @@ type SetupPageProps = {
   config: GameConfig | null;
   nickname: string;
   onNicknameChange: (value: string) => void;
-  avatar: AvatarId;
-  onAvatarChange: (avatar: AvatarId) => void;
+  avatar: AvatarValue;
+  onAvatarChange: (avatar: AvatarValue) => void;
+  accountPhotoUrl?: string | null;
   categories: string[];
   onToggleCategory: (category: string) => void;
   questionCount: number;
@@ -34,6 +35,7 @@ export function SetupPage({
   onNicknameChange,
   avatar,
   onAvatarChange,
+  accountPhotoUrl,
   categories,
   onToggleCategory,
   questionCount,
@@ -88,7 +90,7 @@ export function SetupPage({
         </div>
         <div className="setup-field">
           <span className="field-label" id="setup-avatar-label">Escolha seu avatar</span>
-          <AvatarPicker value={avatar} onChange={onAvatarChange} labelId="setup-avatar-label" />
+          <AvatarPicker value={avatar} onChange={onAvatarChange} labelId="setup-avatar-label" photoUrl={accountPhotoUrl} />
           <p className="field-help">Ele aparece no lobby, no pódio e no ranking.</p>
         </div>
         <fieldset className="category-field" disabled={isCreatingRoom} aria-describedby="category-help">

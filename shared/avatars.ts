@@ -15,9 +15,24 @@ export const AVATARS = [
 
 export type Avatar = (typeof AVATARS)[number];
 export type AvatarId = Avatar['id'];
+/** A preset avatar id or a Google-hosted profile photo URL. */
+export type AvatarValue = AvatarId | string;
+export type AvatarImage = string;
+
+const AVATAR_IMAGE_PATTERN = /^https:\/\/[a-z0-9-]+\.googleusercontent\.com\/[^\s"'<>]+$/i;
 
 export function isAvatarId(value: unknown): value is AvatarId {
   return AVATARS.some((avatar) => avatar.id === value);
+}
+
+export function isAvatarImage(value: unknown): value is AvatarImage {
+  return typeof value === 'string'
+    && value.length <= 2048
+    && AVATAR_IMAGE_PATTERN.test(value);
+}
+
+export function isAvatarValue(value: unknown): value is AvatarValue {
+  return isAvatarId(value) || isAvatarImage(value);
 }
 
 export function avatarById(id: string | undefined): Avatar {

@@ -1,7 +1,7 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { FormEvent } from 'react';
 import { randomAvatarId } from '../../shared/avatars.ts';
-import type { AvatarId } from '../../shared/avatars.ts';
+import type { AvatarValue } from '../../shared/avatars.ts';
 import type { SoundKind } from '../lib/sound.ts';
 import { clearSavedSession, readSavedSession, saveSession, storeNotice, takeStoredNotice } from '../services/session.ts';
 import { emitWithAck, getRoomCodeFromUrl, socket } from '../services/socket.ts';
@@ -21,7 +21,7 @@ export function useQuizSession(playSound: (kind: SoundKind) => void) {
   const [stage, setStage] = useState<Stage>(initialCode ? 'recovering' : 'home');
   const [config, setConfig] = useState<GameConfig | null>(null);
   const [nickname, setNickname] = useState('');
-  const [avatar, setAvatar] = useState<AvatarId>(randomAvatarId);
+  const [avatar, setAvatar] = useState<AvatarValue>(randomAvatarId);
   const [categories, setCategories] = useState<string[]>([]);
   const [questionCount, setQuestionCount] = useState(5);
   const [timePerQuestionSeconds, setTimePerQuestionSeconds] = useState(20);
@@ -46,6 +46,12 @@ export function useQuizSession(playSound: (kind: SoundKind) => void) {
   const lastTickSecondRef = useRef(0);
   const recoveryInProgress = useRef(false);
   const queuePending = useRef(false);
+  const avatarTouched = useRef(false);
+
+  const applyAccountAvatar = useCallback((photoUrl: string | null | undefined) => {
+    if (!photoUrl || avatarTouched.current) return;
+    setAvatar(photoUrl);
+  }, []);
 
   const isMaster = Boolean(room?.players.find((player) => player.id === playerId)?.isMaster);
 
@@ -473,7 +479,8 @@ export function useQuizSession(playSound: (kind: SoundKind) => void) {
     setError('');
   }
 
-  function changeAvatar(nextAvatar: AvatarId) {
+  function changeAvatar(nextAvatar: AvatarValue) {
+    avatarTouched.current = true;
     setAvatar(nextAvatar);
     playSound('pop');
   }
@@ -485,6 +492,7 @@ export function useQuizSession(playSound: (kind: SoundKind) => void) {
     setNickname,
     avatar,
     changeAvatar,
+    applyAccountAvatar,
     categories,
     toggleCategory,
     questionCount,

@@ -115,6 +115,41 @@ test('keeps the chosen avatar across join, snapshot and shared serialization', (
   }
 });
 
+test('accepts Google profile photos but rejects other image hosts', () => {
+  const photo = 'https://lh3.googleusercontent.com/a/abc123=s96-c';
+  const { room, player } = createRoom({
+    categories: ['Filmes'],
+    questionCount: 5,
+    timePerQuestionSeconds: 10,
+    nickname: 'Mestre',
+    avatar: photo
+  });
+  try {
+    assert.equal(player.avatar, photo);
+    const guest = joinRoom(room, 'Ana', photo);
+    assert.equal(guest.avatar, photo);
+    const restored = deserializeRoom(serializeRoom(room));
+    assert.equal(restored.players.get(player.id)?.avatar, photo);
+
+    assert.throws(
+      () => joinRoom(room, 'Bia', 'https://evil.example/avatar.png'),
+      /avatar válido/
+    );
+    assert.throws(
+      () => createRoom({
+        categories: ['Filmes'],
+        questionCount: 5,
+        timePerQuestionSeconds: 10,
+        nickname: 'Bia',
+        avatar: 'https://evil.example/avatar.png'
+      }),
+      /avatar válido/
+    );
+  } finally {
+    closeRoom(room);
+  }
+});
+
 test('rejects an invalid nickname and impossible question configuration', () => {
   const filmesCount = questionBank.filter((question) => question.categoria === 'Filmes').length;
   assert.throws(() => createRoom({
