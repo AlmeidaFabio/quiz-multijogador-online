@@ -21,6 +21,18 @@ export function playerForSocket(room: Room, socket: Socket) {
   return playerId ? room.players.get(playerId) : undefined;
 }
 
+export function requireAuthenticatedUser(socket: Socket, ack?: Ack): boolean {
+  if (socket.data.authUser) {
+    return true;
+  }
+  ack?.({
+    ok: false,
+    errorCode: 'AUTH_REQUIRED',
+    message: 'Entre com sua conta Google para criar uma sala.'
+  });
+  return false;
+}
+
 export async function allowSocketAction(socket: Socket, action: string, limit: number, ack?: Ack): Promise<boolean> {
   const key = `${action}:${socket.handshake.address || 'unknown'}`;
   const result = await consumeSharedRateLimit(key, limit, rateLimitConfig.windowMs);

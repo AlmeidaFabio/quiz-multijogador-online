@@ -12,11 +12,14 @@ import {
   withLockedRoom,
   withSharedLock
 } from '../shared-store.ts';
-import { allowSocketAction, isRecord, requestIp } from './shared.ts';
+import { allowSocketAction, isRecord, requestIp, requireAuthenticatedUser } from './shared.ts';
 import type { Ack } from './shared.ts';
 
 export function registerRoomHandlers(io: Server, socket: Socket, runtime: RoomRuntime): void {
   socket.on('room:create', async (input: unknown, ack?: Ack<{ code: string; playerId: string; reconnectToken: string }>) => {
+    if (!requireAuthenticatedUser(socket, ack)) {
+      return;
+    }
     if (!await allowSocketAction(socket, 'create-room', rateLimitConfig.createRoomPerIp, ack)) {
       return;
     }
@@ -75,6 +78,9 @@ export function registerRoomHandlers(io: Server, socket: Socket, runtime: RoomRu
     input: unknown,
     ack?: Ack<{ queued: true; position: number; total: number }>
   ) => {
+    if (!requireAuthenticatedUser(socket, ack)) {
+      return;
+    }
     if (!await allowSocketAction(socket, 'queue-room', rateLimitConfig.queueRoomPerIp, ack)) {
       return;
     }
