@@ -15,6 +15,11 @@ import { SetupPage } from './components/SetupPage.tsx';
 import { useQuizSession } from './game/useQuizSession.ts';
 import { usePresentationSettings } from './hooks/usePresentationSettings.ts';
 
+function nicknameFromAccount(name: string): string {
+  const normalized = name.trim().replace(/\s+/g, ' ').slice(0, 20);
+  return normalized.length >= 2 ? normalized : 'Jogador';
+}
+
 export default function App() {
   const presentation = usePresentationSettings();
   const game = useQuizSession(presentation.playSound);
@@ -53,16 +58,23 @@ export default function App() {
     return () => window.removeEventListener('keydown', closeOnEscape);
   }, [isThemeMenuOpen]);
 
+  function beginConfiguration() {
+    if (auth.user && !game.nickname.trim()) {
+      game.setNickname(nicknameFromAccount(auth.user.name));
+    }
+    game.startConfiguration();
+  }
+
   function handleEntryContinue() {
     setIsEntryModalOpen(false);
     setAuthError('');
-    game.startConfiguration();
+    beginConfiguration();
   }
 
   function handleStart() {
     setAuthError('');
     if (auth.user) {
-      game.startConfiguration();
+      beginConfiguration();
       return;
     }
     setIsEntryModalOpen(true);
