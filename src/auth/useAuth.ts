@@ -42,10 +42,14 @@ export function useAuth() {
   }, []);
 
   const logout = useCallback(async () => {
-    const response = await fetch('/api/auth/logout', { method: 'POST' });
-    if (response.ok) {
-      setState((current) => ({ ...current, user: null }));
-      return;
+    try {
+      const response = await fetch('/api/auth/logout', { method: 'POST' });
+      if (response.ok) {
+        setState((current) => ({ ...current, user: null }));
+        return;
+      }
+    } catch {
+      // Mantém o usuário atual e tenta restaurar o estado real abaixo.
     }
     await refresh();
   }, [refresh]);

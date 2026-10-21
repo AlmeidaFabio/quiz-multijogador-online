@@ -1,5 +1,6 @@
 import type { FastifyBaseLogger } from 'fastify';
 import type { Server } from 'socket.io';
+import type { AuthStore } from '../auth/store.ts';
 import { roomConfig } from '../config.ts';
 import type { RoomRuntime } from '../rooms/runtime.ts';
 import { removeRoomCreationRequest, withLockedRoom, withSharedLock } from '../shared-store.ts';
@@ -7,9 +8,9 @@ import { registerGameHandlers } from './game-handlers.ts';
 import { registerRoomHandlers } from './room-handlers.ts';
 import { playerForSocket } from './shared.ts';
 
-export function registerSocketHandlers(io: Server, runtime: RoomRuntime, logger: FastifyBaseLogger): void {
+export function registerSocketHandlers(io: Server, runtime: RoomRuntime, logger: FastifyBaseLogger, authStore: AuthStore | null): void {
   io.on('connection', (socket) => {
-    registerRoomHandlers(io, socket, runtime);
+    registerRoomHandlers(io, socket, runtime, authStore);
     registerGameHandlers(io, socket, runtime);
 
     socket.on('disconnect', () => {

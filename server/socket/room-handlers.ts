@@ -1,5 +1,6 @@
 import { randomUUID } from 'node:crypto';
 import type { Server, Socket } from 'socket.io';
+import type { AuthStore } from '../auth/store.ts';
 import { rateLimitConfig, roomConfig } from '../config.ts';
 import { joinRoom, rejoinRoom, validateRoomCreationInput } from '../game.ts';
 import type { RoomRuntime } from '../rooms/runtime.ts';
@@ -15,9 +16,9 @@ import {
 import { allowSocketAction, isRecord, requestIp, requireAuthenticatedUser } from './shared.ts';
 import type { Ack } from './shared.ts';
 
-export function registerRoomHandlers(io: Server, socket: Socket, runtime: RoomRuntime): void {
+export function registerRoomHandlers(io: Server, socket: Socket, runtime: RoomRuntime, authStore: AuthStore | null): void {
   socket.on('room:create', async (input: unknown, ack?: Ack<{ code: string; playerId: string; reconnectToken: string }>) => {
-    if (!requireAuthenticatedUser(socket, ack)) {
+    if (!await requireAuthenticatedUser(socket, authStore, ack)) {
       return;
     }
     if (!await allowSocketAction(socket, 'create-room', rateLimitConfig.createRoomPerIp, ack)) {
@@ -78,7 +79,7 @@ export function registerRoomHandlers(io: Server, socket: Socket, runtime: RoomRu
     input: unknown,
     ack?: Ack<{ queued: true; position: number; total: number }>
   ) => {
-    if (!requireAuthenticatedUser(socket, ack)) {
+    if (!await requireAuthenticatedUser(socket, authStore, ack)) {
       return;
     }
     if (!await allowSocketAction(socket, 'queue-room', rateLimitConfig.queueRoomPerIp, ack)) {

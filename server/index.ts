@@ -45,7 +45,7 @@ const timerRecoveryInterval = setInterval(() => runtime.syncAllRoomTimers(), 100
 timerRecoveryInterval.unref();
 
 attachSocketAuth(io, authStore, app.log);
-registerSocketHandlers(io, runtime, app.log);
+registerSocketHandlers(io, runtime, app.log, authStore);
 
 app.addHook('onClose', async () => {
   clearInterval(timerRecoveryInterval);

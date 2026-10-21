@@ -12,9 +12,11 @@ export function attachSocketAuth(io: Server, store: AuthStore | null, logger: Fa
     try {
       const token = parseCookies(socket.handshake.headers.cookie)[SESSION_COOKIE];
       if (token) {
-        const user = await store.findUserBySession(hashToken(token));
+        const tokenHash = hashToken(token);
+        const user = await store.findUserBySession(tokenHash);
         if (user) {
           socket.data.authUser = user;
+          socket.data.sessionTokenHash = tokenHash;
         }
       }
     } catch (error) {

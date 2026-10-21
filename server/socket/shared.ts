@@ -1,4 +1,5 @@
 import type { Socket } from 'socket.io';
+import type { AuthStore } from '../auth/store.ts';
 import { rateLimitConfig } from '../config.ts';
 import { consumeSharedRateLimit } from '../shared-store.ts';
 import type { Room } from '../types.ts';
@@ -21,10 +22,21 @@ export function playerForSocket(room: Room, socket: Socket) {
   return playerId ? room.players.get(playerId) : undefined;
 }
 
-export function requireAuthenticatedUser(socket: Socket, ack?: Ack): boolean {
-  if (socket.data.authUser) {
-    return true;
+export async function requireAuthenticatedUser(socket: Socket, store: AuthStore | null, ack?: Ack): Promise<boolean> {
+  const tokenHash = socket.data.sessionTokenHash as string | undefined;
+  if (store && tokenHash) {
+    try {
+      const user = await store.findUserBySession(tokenHash);
+      if (user) {
+        socket.data.authUser = user;
+        return true;
+      }
+    } catch {
+      // A falha de banco é tratada como sessão inválida.
+    }
   }
+  delete socket.data.authUser;
+  delete socket.data.sessionTokenHash;
   ack?.({
     ok: false,
     errorCode: 'AUTH_REQUIRED',
