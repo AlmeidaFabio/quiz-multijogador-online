@@ -222,5 +222,805 @@
     "enunciado": "Qual filme da Disney tem a canção 'Let It Go'?",
     "alternativas": ["Frozen", "Valente", "Enrolados", "Moana"],
     "correta": 0
+  },
+  {
+    "id": "fil-0029",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O filme 'O Poderoso Chefão' foi dirigido por Steven Spielberg.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0030",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O filme 'Tubarão' foi dirigido por Francis Ford Coppola.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0031",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O filme 'Psicose' foi dirigido por Stanley Kubrick.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0032",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O filme '2001: Uma Odisseia no Espaço' foi dirigido por Alfred Hitchcock.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0033",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'Cidadão Kane' foi dirigido por Orson Welles.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0034",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'O Labirinto do Fauno' foi dirigido por Guillermo del Toro.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0035",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'Duna' (2021) foi dirigido por Christopher Nolan.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0036",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'O Auto da Compadecida' foi dirigido por Guel Arraes.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0037",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'Central do Brasil' foi dirigido por José Padilha.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0038",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'Tropa de Elite' foi dirigido por Walter Salles.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0039",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'Bacurau' foi dirigido por Kleber Mendonça Filho e Juliano Dornelles.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0040",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'Que Horas Ela Volta?' foi dirigido por Anna Muylaert.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0041",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'Parasita' foi dirigido por Bong Joon-ho.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0042",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'Oppenheimer' foi dirigido por Denis Villeneuve.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0043",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'Tudo em Todo Lugar ao Mesmo Tempo' foi dirigido por Daniel Kwan e Daniel Scheinert.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0044",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'O Senhor dos Anéis' foi dirigido por Peter Jackson.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0045",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Hannibal Lecter em \"O Silêncio dos Inocentes\"?",
+    "alternativas": ["Brian Cox", "Anthony Hopkins", "Jodie Foster", "Mads Mikkelsen"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0046",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Forrest Gump no filme de 1994?",
+    "alternativas": ["Bill Murray", "Kevin Costner", "Robin Williams", "Tom Hanks"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0047",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Jack Sparrow na saga \"Piratas do Caribe\"?",
+    "alternativas": ["Orlando Bloom", "Geoffrey Rush", "Javier Bardem", "Johnny Depp"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0048",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Neo em \"Matrix\"?",
+    "alternativas": ["Hugo Weaving", "Laurence Fishburne", "Carrie-Anne Moss", "Keanu Reeves"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0049",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Katniss Everdeen em \"Jogos Vorazes\"?",
+    "alternativas": ["Kristen Stewart", "Jennifer Lawrence", "Emma Watson", "Shailene Woodley"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0050",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Harry Potter nos filmes da saga?",
+    "alternativas": ["Daniel Radcliffe", "Tom Felton", "Eddie Redmayne", "Rupert Grint"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0051",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Frodo em \"O Senhor dos Anéis\"?",
+    "alternativas": ["Sean Astin", "Viggo Mortensen", "Elijah Wood", "Ian McKellen"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0052",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta a Mulher-Maravilha no filme de 2017?",
+    "alternativas": ["Brie Larson", "Scarlett Johansson", "Gal Gadot", "Margot Robbie"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0053",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta o Pantera Negra no filme de 2018?",
+    "alternativas": ["Anthony Mackie", "Chadwick Boseman", "Ryan Coogler", "Michael B. Jordan"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0054",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta o Coringa no filme \"Coringa\" (2019)?",
+    "alternativas": ["Jared Leto", "Joaquin Phoenix", "Jack Nicholson", "Heath Ledger"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0055",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Batman em \"O Cavaleiro das Trevas\"?",
+    "alternativas": ["Ben Affleck", "Michael Keaton", "Christian Bale", "Robert Pattinson"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0056",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Tony Stark/Homem de Ferro?",
+    "alternativas": ["Chris Hemsworth", "Chris Evans", "Robert Downey Jr.", "Mark Ruffalo"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0057",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Ellen Ripley em \"Alien\"?",
+    "alternativas": ["Charlize Theron", "Sigourney Weaver", "Linda Hamilton", "Jodie Foster"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0058",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta John McClane em \"Duro de Matar\"?",
+    "alternativas": ["Sylvester Stallone", "Bruce Willis", "Arnold Schwarzenegger", "Jean-Claude Van Damme"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0059",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Indiana Jones?",
+    "alternativas": ["Michael Douglas", "Sean Connery", "Harrison Ford", "Tom Selleck"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0060",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Marty McFly em \"De Volta para o Futuro\"?",
+    "alternativas": ["Tom Wilson", "Christopher Lloyd", "Lea Thompson", "Michael J. Fox"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0061",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Rose em \"Titanic\"?",
+    "alternativas": ["Julia Roberts", "Celine Dion", "Kate Winslet", "Nicole Kidman"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0062",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Trinity em \"Matrix\"?",
+    "alternativas": ["Carrie-Anne Moss", "Monica Bellucci", "Halle Berry", "Jada Pinkett Smith"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0063",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Morpheus em \"Matrix\"?",
+    "alternativas": ["Denzel Washington", "Laurence Fishburne", "Will Smith", "Samuel L. Jackson"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0064",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta James Bond em \"Cassino Royale\" (2006)?",
+    "alternativas": ["Sean Connery", "Pierce Brosnan", "Daniel Craig", "Roger Moore"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0065",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Loki no Universo Cinematográfico Marvel?",
+    "alternativas": ["Benedict Cumberbatch", "Owen Wilson", "Chris Hemsworth", "Tom Hiddleston"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0066",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Viúva Negra no Universo Cinematográfico Marvel?",
+    "alternativas": ["Florence Pugh", "Scarlett Johansson", "Rachel Weisz", "Elizabeth Olsen"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0067",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Capitão América no Universo Cinematográfico Marvel?",
+    "alternativas": ["Paul Rudd", "Anthony Mackie", "Chris Evans", "Sebastian Stan"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0068",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "De qual filme é a frase \"May the Force be with you\"?",
+    "alternativas": ["Matrix", "Star Trek", "Duna", "Star Wars"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0069",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "De qual filme é a frase \"Here's Johnny!\"?",
+    "alternativas": ["Psicose", "O Iluminado", "O Sexto Sentido", "O Exorcista"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0070",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "De qual filme é a frase \"I'll be back\"?",
+    "alternativas": ["O Exterminador do Futuro", "RoboCop", "Alien", "Predador"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0071",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "De qual filme é a frase \"Why so serious?\"?",
+    "alternativas": ["Batman: O Cavaleiro das Trevas", "Coringa", "Batman Begins", "Oppenheimer"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0072",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece a nação fictícia de Wakanda?",
+    "alternativas": ["Doutor Estranho", "Vingadores", "Homem-Formiga", "Pantera Negra"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0073",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece o planeta desértico Arrakis?",
+    "alternativas": ["Interestelar", "Mad Max", "Duna", "Star Wars"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0074",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece o povo Na'vi?",
+    "alternativas": ["O Senhor dos Anéis", "Avatar", "Guardiões da Galáxia", "Planeta dos Macacos"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0075",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual animação se passa em uma cidade habitada por animais chamada Zootopia?",
+    "alternativas": ["Madagascar", "Sing", "A Era do Gelo", "Zootopia"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0076",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual animação mostra as emoções dentro da mente de uma menina?",
+    "alternativas": ["Divertida Mente", "Soul", "Up", "Luca"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0077",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual animação conta a história de um rato que quer cozinhar?",
+    "alternativas": ["WALL-E", "Valente", "Up", "Ratatouille"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0078",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual animação acompanha um peixe-palhaço em busca do filho?",
+    "alternativas": ["A Pequena Sereia", "Procurando Nemo", "O Espanta Tubarões", "Luca"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0079",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual animação tem um robô solitário encarregado de limpar a Terra?",
+    "alternativas": ["Robôs", "O Gigante de Ferro", "WALL-E", "Big Hero 6"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0080",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual animação mostra uma família de super-heróis liderada pelo Sr. Incrível?",
+    "alternativas": ["Liga da Justiça", "Vingadores", "Os Incríveis", "Superman"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0081",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual animação mostra monstros que assustam crianças para gerar energia?",
+    "alternativas": ["Monstros S.A.", "Hotel Transilvânia", "A Casa Monstro", "ParaNorman"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0082",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual animação a protagonista troca a voz por pernas?",
+    "alternativas": ["Mulan", "A Bela e a Fera", "Moana", "A Pequena Sereia"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0083",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual animação uma jovem perde um sapato de cristal?",
+    "alternativas": ["A Bela Adormecida", "Rapunzel", "Branca de Neve", "Cinderela"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0084",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual animação o protagonista encontra uma lâmpada mágica?",
+    "alternativas": ["Mulan", "Aladdin", "A Bela e a Fera", "O Ladrão de Bagdá"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0085",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual animação uma jovem se apaixona por uma fera?",
+    "alternativas": ["Frozen", "Cinderela", "A Bela e a Fera", "A Bela Adormecida"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0086",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual animação um boneco de madeira ganha vida?",
+    "alternativas": ["Pinocchio", "Dumbo", "Bambi", "Peter Pan"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0087",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual animação uma jovem polinésia navega para salvar sua ilha?",
+    "alternativas": ["Mulan", "Moana", "Lilo & Stitch", "Raya e o Último Dragão"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0088",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual animação a protagonista tem cabelos mágicos muito longos?",
+    "alternativas": ["Frozen", "A Bela Adormecida", "Cinderela", "Enrolados"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0089",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual foi o primeiro longa-metragem de animação da Disney?",
+    "alternativas": ["Fantasia", "Cinderela", "Branca de Neve e os Sete Anões", "Pinocchio"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0090",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual animação venceu o primeiro Oscar de Melhor Filme de Animação?",
+    "alternativas": ["Os Incríveis", "Shrek", "Procurando Nemo", "Monstros S.A."],
+    "correta": 1
+  },
+  {
+    "id": "fil-0091",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual animação de Guillermo del Toro venceu o Oscar de Melhor Filme de Animação em 2023?",
+    "alternativas": ["Pinóquio de Disney", "Pinóquio de Guillermo del Toro", "Soul", "Encanto"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0092",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual foi o primeiro filme sequência a vencer o Oscar de Melhor Filme?",
+    "alternativas": ["Rocky", "O Poderoso Chefão", "O Poderoso Chefão: Parte II", "O Silêncio dos Inocentes"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0093",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece o personagem Tyler Durden?",
+    "alternativas": ["Seven", "O Silêncio dos Inocentes", "Clube da Luta", "Psicose"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0094",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece o personagem Patrick Bateman?",
+    "alternativas": ["Drive", "Psicopata Americano", "Clube da Luta", "Nightcrawler"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0095",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece o personagem conhecido como \"The Dude\"?",
+    "alternativas": ["O Barzinho", "Fargo", "O Grande Lebowski", "Queime Depois de Ler"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0096",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece o espadachim Inigo Montoya?",
+    "alternativas": ["A História Sem Fim", "Excalibur", "O Senhor dos Anéis", "A Princesa Prometida"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0097",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece o personagem Norman Bates?",
+    "alternativas": ["Janela Indiscreta", "O Exorcista", "Psicose", "O Iluminado"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0098",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece o computador HAL 9000?",
+    "alternativas": ["Blade Runner", "2001: Uma Odisseia no Espaço", "Alien", "Matrix"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0099",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece o personagem John Connor?",
+    "alternativas": ["RoboCop", "Eu, Robô", "Ex Machina", "O Exterminador do Futuro"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0100",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual franquia aparece o líder Autobot Optimus Prime?",
+    "alternativas": ["Transformers", "RoboCop", "Pacific Rim", "Power Rangers"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0101",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece o palhaço Pennywise?",
+    "alternativas": ["O Exorcista", "A Hora do Pesadelo", "Poltergeist", "It: A Coisa"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0102",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece o guaxinim falante Rocket?",
+    "alternativas": ["Thor", "Homem-Formiga", "Guardiões da Galáxia", "Vingadores"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0103",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece a ilha de Themyscira?",
+    "alternativas": ["Mulher-Maravilha", "Liga da Justiça", "Aquaman", "Thor"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0104",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece a personagem Bella Swan?",
+    "alternativas": ["Crepúsculo", "A Hora do Pesadelo", "Entrevista com o Vampiro", "Carrie"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0105",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual franquia aparece o agente Jason Bourne?",
+    "alternativas": ["007", "Jack Ryan", "A Identidade Bourne", "Missão: Impossível"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0106",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual franquia aparece o agente Ethan Hunt?",
+    "alternativas": ["A Identidade Bourne", "007", "Velocidade Máxima", "Missão: Impossível"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0107",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual franquia aparece Dominic Toretto?",
+    "alternativas": ["Bullitt", "Velozes e Furiosos", "Taxi", "Need for Speed"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0108",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece a personagem Furiosa?",
+    "alternativas": ["Mad Max: Estrada da Fúria", "Mad Max", "Doomsday", "Death Race"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0109",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece o Dr. Emmett Brown?",
+    "alternativas": ["E.T. — O Extraterrestre", "Matrix", "Interestelar", "De Volta para o Futuro"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0110",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual filme aparece o boxeador Apollo Creed?",
+    "alternativas": ["Rocky, um Lutador", "Ali", "Touro Indomável", "Creed"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0111",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do mago que guia Frodo na saga \"O Senhor dos Anéis\"?",
+    "alternativas": ["Elrond", "Saruman", "Radagast", "Gandalf"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0112",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual franquia aparece Darth Vader?",
+    "alternativas": ["Battlestar Galactica", "Duna", "Star Trek", "Star Wars"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0113",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem dirigiu \"O Regresso\" (The Revenant)?",
+    "alternativas": ["Alejandro González Iñárritu", "Guillermo del Toro", "Denis Villeneuve", "Alfonso Cuarón"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0114",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem dirigiu \"Gravidade\"?",
+    "alternativas": ["Christopher Nolan", "Guillermo del Toro", "Alfonso Cuarón", "Alejandro González Iñárritu"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0115",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem dirigiu \"La La Land\"?",
+    "alternativas": ["Barry Jenkins", "Greta Gerwig", "Damien Chazelle", "Wes Anderson"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0116",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem dirigiu \"Moonlight: Sob a Luz do Luar\"?",
+    "alternativas": ["Damien Chazelle", "Barry Jenkins", "Spike Lee", "Jordan Peele"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0117",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem dirigiu \"Corra!\" (Get Out)?",
+    "alternativas": ["Jordan Peele", "Spike Lee", "Ari Aster", "Barry Jenkins"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0118",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem dirigiu \"Coringa\" (2019)?",
+    "alternativas": ["Todd Phillips", "David Fincher", "Christopher Nolan", "Zack Snyder"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0119",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem dirigiu \"Barbie\" (2023)?",
+    "alternativas": ["Greta Gerwig", "Patty Jenkins", "Margot Robbie", "Chloé Zhao"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0120",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem dirigiu \"O Grande Hotel Budapeste\"?",
+    "alternativas": ["Yorgos Lanthimos", "Wes Anderson", "Noah Baumbach", "Taika Waititi"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0121",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem dirigiu \"Alien, o Oitavo Passageiro\"?",
+    "alternativas": ["David Fincher", "Ridley Scott", "James Cameron", "John Carpenter"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0122",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem dirigiu \"O Exorcista\"?",
+    "alternativas": ["George A. Romero", "Stanley Kubrick", "Roman Polanski", "William Friedkin"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0123",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem dirigiu \"Apocalypse Now\"?",
+    "alternativas": ["Martin Scorsese", "Oliver Stone", "Francis Ford Coppola", "Steven Spielberg"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0124",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual atriz interpreta Eunice Paiva em \"Ainda Estou Aqui\"?",
+    "alternativas": ["Fernanda Montenegro", "Sônia Braga", "Glória Pires", "Fernanda Torres"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0125",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual filme de Walter Salles acompanha Che Guevara pela América Latina?",
+    "alternativas": ["Central do Brasil", "A Grande Arte", "Diários de Motocicleta", "Ainda Estou Aqui"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0126",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da protagonista de \"A Hora da Estrela\"?",
+    "alternativas": ["Tieta", "Macabéa", "Capitu", "Gabriela"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0127",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual filme brasileiro de Cao Hamburger se passa durante a Copa de 1970?",
+    "alternativas": ["O Ano em Que Meus Pais Saíram de Férias", "Tropa de Elite", "Cidade de Deus", "Que Horas Ela Volta?"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0128",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual animação brasileira foi indicada ao Oscar em 2016?",
+    "alternativas": ["Tito e os Pássaros", "Uma História de Amor e Fúria", "Rio", "O Menino e o Mundo"],
+    "correta": 3
   }
 ]
