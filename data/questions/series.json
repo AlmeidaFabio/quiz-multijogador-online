@@ -222,5 +222,805 @@
     "enunciado": "Qual série da Apple TV+ acompanha um treinador de futebol americano contratado para treinar um time inglês?",
     "alternativas": ["Severance", "Ted Lasso", "Friday Night Lights", "The Morning Show"],
     "correta": 1
+  },
+  {
+    "id": "ser-0029",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Better Call Saul é um reboot de Breaking Bad.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0030",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Os números 4, 8, 15, 16, 23 e 42 aparecem em Stranger Things.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0031",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "How I Met Your Mother é narrada por Barney Stinson.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0032",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O café Central Perk aparece em Seinfeld.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0033",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Ted Lasso treina o Manchester City.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0034",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "A minissérie Chernobyl retrata o acidente nuclear de Fukushima em 2011.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0035",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Dark se passa na cidade alemã de Berlim.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0036",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "A TARDIS é a nave espacial de Star Trek.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0037",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Sam e Dean Winchester são irmãos em Supernatural.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0038",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "ER se passa em um hospital de Chicago.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0039",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Bridgerton se passa na Londres do século XIX.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0040",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "A família Hargreeves é o centro de The Umbrella Academy.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0041",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Black Mirror é uma série antológica.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0042",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Peter Griffin é o protagonista de Family Guy.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0043",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Scooby-Doo e seus amigos formam a Mistério S.A.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0044",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Billy Butcher é o líder dos Boys em The Boys.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0045",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"The Sopranos\", qual é o sobrenome da família mafiosa de Tony?",
+    "alternativas": ["Gambino", "Barzini", "Soprano", "Corleone"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0046",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Breaking Bad\", qual é o nome da esposa de Walter White?",
+    "alternativas": ["Andrea Cantillo", "Marie Schrader", "Skyler White", "Jane Margolis"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0047",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Breaking Bad\", qual é o nome da filha de Walter White?",
+    "alternativas": ["Marie Schrader", "Skyler White", "Jane Margolis", "Holly White"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0048",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de \"Better Call Saul\"?",
+    "alternativas": ["Gus Fring", "Mike Ehrmantraut", "Jimmy McGill", "Walter White"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0049",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual cidade se passa \"The Wire\"?",
+    "alternativas": ["Chicago", "Nova York", "Baltimore", "Los Angeles"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0050",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Mad Men\", qual é o nome da agência de publicidade de Don Draper?",
+    "alternativas": ["Sterling Cooper", "McCann Erickson", "Waystar Royco", "Dunder Mifflin"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0051",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual família é o centro de \"Ozark\"?",
+    "alternativas": ["Soprano", "White", "Roy", "Byrde"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0052",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Ozark\", qual é o nome da matriarca da família Byrde?",
+    "alternativas": ["Carmela Soprano", "Wendy Byrde", "Shiv Roy", "Skyler White"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0053",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta a rainha Elizabeth II na primeira temporada de \"The Crown\"?",
+    "alternativas": ["Imelda Staunton", "Helena Bonham Carter", "Claire Foy", "Olivia Colman"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0054",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta o príncipe Philip na primeira temporada de \"The Crown\"?",
+    "alternativas": ["Matt Smith", "Tobias Menzies", "Josh O'Connor", "Jonathan Pryce"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0055",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Seinfeld\", qual é o nome do vizinho excêntrico de Jerry?",
+    "alternativas": ["George Costanza", "Cosmo Kramer", "Elaine Benes", "Newman"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0056",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual cidade se passa \"The Big Bang Theory\"?",
+    "alternativas": ["Los Angeles", "Chicago", "Nova York", "Pasadena"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0057",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do físico teórico protagonista de \"The Big Bang Theory\"?",
+    "alternativas": ["Raj Koothrappali", "Leonard Hofstadter", "Howard Wolowitz", "Sheldon Cooper"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0058",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do engenheiro que completa o grupo de amigos em \"The Big Bang Theory\"?",
+    "alternativas": ["Sheldon Cooper", "Leonard Hofstadter", "Howard Wolowitz", "Raj Koothrappali"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0059",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual personagem de \"Friends\" canta a música \"Smelly Cat\"?",
+    "alternativas": ["Rachel Green", "Phoebe Buffay", "Joey Tribbiani", "Monica Geller"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0060",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem é o chefe da filial de Scranton em \"The Office\" (EUA)?",
+    "alternativas": ["Andy Bernard", "Jim Halpert", "Michael Scott", "Dwight Schrute"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0061",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual ator interpreta Jim Halpert em \"The Office\" (EUA)?",
+    "alternativas": ["Steve Carell", "Ed Helms", "John Krasinski", "Rainn Wilson"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0062",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da protagonista de \"Parks and Recreation\"?",
+    "alternativas": ["Ann Perkins", "Donna Meagle", "Leslie Knope", "April Ludgate"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0063",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de \"Brooklyn Nine-Nine\"?",
+    "alternativas": ["Ray Holt", "Terry Jeffords", "Charles Boyle", "Jake Peralta"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0064",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual faculdade comunitária o grupo de \"Community\" estuda?",
+    "alternativas": ["Yale", "Greendale", "Columbia", "Princeton"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0065",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o sobrenome da família disfuncional de \"Arrested Development\"?",
+    "alternativas": ["Byrde", "Soprano", "Roy", "Bluth"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0066",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da protagonista de \"New Girl\"?",
+    "alternativas": ["Nick Miller", "Jess Day", "Cece Parekh", "Schmidt"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0067",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da protagonista de \"The Good Place\"?",
+    "alternativas": ["Janet", "Mindy St. Claire", "Eleanor Shellstrop", "Tahani Al-Jamil"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0068",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o sobrenome da família que protagoniza \"Schitt's Creek\"?",
+    "alternativas": ["Brewer", "Schitt", "Levy", "Rose"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0069",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Game of Thrones\", quem é conhecida como a Mãe dos Dragões?",
+    "alternativas": ["Arya Stark", "Daenerys Targaryen", "Sansa Stark", "Cersei Lannister"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0070",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Game of Thrones\", qual é o nome do anão da família Lannister?",
+    "alternativas": ["Tyrion Lannister", "Jaime Lannister", "Joffrey Baratheon", "Tywin Lannister"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0071",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Succession\", qual é o nome da empresa controlada pela família Roy?",
+    "alternativas": ["Waystar Royco", "Vought International", "Pierce Global", "GoJo"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0072",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de \"Peaky Blinders\"?",
+    "alternativas": ["Thomas Shelby", "Alfie Solomons", "Arthur Shelby", "Luca Changretta"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0073",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual cidade se passa \"Peaky Blinders\"?",
+    "alternativas": ["Birmingham", "Liverpool", "Manchester", "Londres"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0074",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de \"The Last of Us\"?",
+    "alternativas": ["Tommy Miller", "Henry", "Bill", "Joel Miller"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0075",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"The Handmaid's Tale\", qual é o nome do país autoritário onde a história se passa?",
+    "alternativas": ["Narnia", "Westeros", "Panem", "Gilead"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0076",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de \"House of Cards\" (versão americana)?",
+    "alternativas": ["Garrett Walker", "Doug Stamper", "Peter Russo", "Frank Underwood"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0077",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Narcos\", qual é o nome do traficante colombiano retratado?",
+    "alternativas": ["El Chapo", "Pablo Escobar", "Griselda Blanco", "Carlos Lehder"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0078",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"La Casa de Papel\", qual é o apelido do líder do assalto?",
+    "alternativas": ["Tóquio", "Professor", "Berlim", "Nairóbi"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0079",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Stranger Things\", qual é o nome do xerife de Hawkins?",
+    "alternativas": ["Eddie Munson", "Steve Harrington", "Jim Hopper", "Murray Bauman"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0080",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Stranger Things\", qual é o nome do monstro principal da primeira temporada?",
+    "alternativas": ["Demogorgon", "Vecna", "Mind Flayer", "Demobat"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0081",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"The Walking Dead\", qual é o nome do protagonista?",
+    "alternativas": ["Glenn Rhee", "Daryl Dixon", "Rick Grimes", "Negan"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0082",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"The Walking Dead\", qual personagem é conhecido por usar uma besta?",
+    "alternativas": ["Negan", "Rick Grimes", "Daryl Dixon", "Glenn Rhee"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0083",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de \"Dexter\"?",
+    "alternativas": ["Harry Morgan", "James Doakes", "Debra Morgan", "Dexter Morgan"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0084",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Hannibal Lecter na série \"Hannibal\"?",
+    "alternativas": ["Hugh Dancy", "Laurence Fishburne", "Anthony Hopkins", "Mads Mikkelsen"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0085",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Sherlock Holmes na série \"Sherlock\" da BBC?",
+    "alternativas": ["Robert Downey Jr.", "Johnny Lee Miller", "Martin Freeman", "Benedict Cumberbatch"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0086",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta o Dr. John Watson na série \"Sherlock\"?",
+    "alternativas": ["Mark Gatiss", "Rupert Graves", "Martin Freeman", "Benedict Cumberbatch"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0087",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do capitão da Enterprise na série original de \"Star Trek\"?",
+    "alternativas": ["Jean-Luc Picard", "James T. Kirk", "Kathryn Janeway", "Benjamin Sisko"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0088",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do capitão da Enterprise em \"Star Trek: A Nova Geração\"?",
+    "alternativas": ["Data", "William Riker", "Jean-Luc Picard", "James T. Kirk"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0089",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"The Mandalorian\", qual é o nome verdadeiro do protagonista?",
+    "alternativas": ["Boba Fett", "Din Djarin", "Grogu", "Paz Vizsla"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0090",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Westworld\", qual empresa controla o parque?",
+    "alternativas": ["Delos", "Lumon", "Vought", "Waystar"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0091",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quais agentes formam a dupla principal de \"The X-Files\"?",
+    "alternativas": ["Mulder e Scully", "Castle e Beckett", "Booth e Brennan", "Benson e Stabler"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0092",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da protagonista de \"Buffy the Vampire Slayer\"?",
+    "alternativas": ["Willow Rosenberg", "Dawn Summers", "Buffy Summers", "Faith Lehane"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0093",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"The Vampire Diaries\", qual é o nome da cidade onde a história se passa?",
+    "alternativas": ["Riverdale", "Forks", "Hawkins", "Mystic Falls"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0094",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da protagonista de \"Grey's Anatomy\"?",
+    "alternativas": ["Meredith Grey", "Cristina Yang", "Alex Karev", "Izzie Stevens"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0095",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do médico protagonista de \"House\"?",
+    "alternativas": ["James Wilson", "Eric Foreman", "Gregory House", "Robert Chase"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0096",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de \"24 Horas\"?",
+    "alternativas": ["David Palmer", "Chloe O'Brian", "Jack Bauer", "Tony Almeida"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0097",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da agente protagonista de \"Homeland\"?",
+    "alternativas": ["Brody", "Quinn", "Carrie Mathison", "Saul Berenson"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0098",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"The Americans\", de qual país são os espiões protagonistas?",
+    "alternativas": ["União Soviética", "China", "Estados Unidos", "Alemanha Oriental"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0099",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o sobrenome da família que vive em \"Downton Abbey\"?",
+    "alternativas": ["Crawley", "Grantham", "Bates", "Carson"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0100",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista masculino de \"Outlander\"?",
+    "alternativas": ["Claire Fraser", "Jamie Fraser", "Black Jack Randall", "Frank Randall"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0101",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista viking de \"Vikings\"?",
+    "alternativas": ["Rollo", "Bjorn Ironside", "Ragnar Lothbrok", "Ivar, o Sem Ossos"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0102",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de \"The Witcher\"?",
+    "alternativas": ["Vesemir", "Yennefer", "Jaskier", "Geralt de Rívia"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0103",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da criança que Geralt protege em \"The Witcher\"?",
+    "alternativas": ["Renfri", "Triss", "Yennefer", "Ciri"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0104",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Wednesday\", qual é o nome da academia frequentada por Wednesday Addams?",
+    "alternativas": ["Hogwarts", "U.A. High School", "Nevermore Academy", "Xavier's School"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0105",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpreta Wednesday Addams na série da Netflix?",
+    "alternativas": ["Christina Ricci", "Jenna Ortega", "Emma Myers", "Catherine Zeta-Jones"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0106",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em \"Severance\", qual é o nome da empresa onde Mark trabalha?",
+    "alternativas": ["Lumon", "Delos", "Vought", "Waystar"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0107",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de \"Severance\"?",
+    "alternativas": ["Mark S.", "Helly R.", "Mark Scout", "Irving B."],
+    "correta": 2
+  },
+  {
+    "id": "ser-0108",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de \"The Bear\"?",
+    "alternativas": ["Sydney Adamu", "Richie Jerimovich", "Marcus", "Carmy Berzatto"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0109",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual cidade se passa \"The Bear\"?",
+    "alternativas": ["Nova York", "Chicago", "Filadélfia", "Boston"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0110",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da rede de hotéis em \"The White Lotus\"?",
+    "alternativas": ["White Lotus", "Marriott", "Four Seasons", "Hilton"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0111",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual cidade da Califórnia se passa \"Big Little Lies\"?",
+    "alternativas": ["Monterey", "San Diego", "Los Angeles", "San Francisco"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0112",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual cidade fictícia vivem os Simpsons?",
+    "alternativas": ["Quahog", "South Park", "Bikini Bottom", "Springfield"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0113",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de \"BoJack Horseman\"?",
+    "alternativas": ["Diane Nguyen", "Todd Chavez", "BoJack Horseman", "Mr. Peanutbutter"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0114",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o sobrenome da família protagonista de \"Bob's Burgers\"?",
+    "alternativas": ["Simpson", "Smith", "Griffin", "Belcher"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0115",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de \"Avatar: A Lenda de Aang\"?",
+    "alternativas": ["Sokka", "Aang", "Zuko", "Katara"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0116",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da nação antagonista em \"Avatar: A Lenda de Aang\"?",
+    "alternativas": ["Nação da Água", "Nação do Fogo", "Nação da Terra", "Nação do Ar"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0117",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da protagonista de \"A Lenda de Korra\"?",
+    "alternativas": ["Asami", "Lin Beifong", "Korra", "Jinora"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0118",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quais irmãos protagonizam \"Gravity Falls\"?",
+    "alternativas": ["Wirt e Greg", "Dipper e Mabel", "Sam e Dean", "Finn e Jake"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0119",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da empresa de entregas de \"Futurama\"?",
+    "alternativas": ["Waystar", "Dunder Mifflin", "Vought", "Planet Express"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0120",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual estado americano se passa \"South Park\"?",
+    "alternativas": ["Flórida", "Califórnia", "Colorado", "Texas"],
+    "correta": 2
+  },
+  {
+    "id": "ser-0121",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da cidade onde vive Bob Esponja?",
+    "alternativas": ["Fundo do Mar", "Bikini Bottom", "Atlântida", "Springfield"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0122",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quais irmãs são as protagonistas de \"Arcane\"?",
+    "alternativas": ["Vi e Jinx", "Elsa e Anna", "Daphne e Velma", "Mabel e Dipper"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0123",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da cidade rica de \"Arcane\"?",
+    "alternativas": ["Zaun", "Noxus", "Demacia", "Piltover"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0124",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual cidade se passa \"Cyberpunk: Edgerunners\"?",
+    "alternativas": ["Night City", "Los Angeles", "Neo-Tokyo", "Nova York"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0125",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de \"Castlevania\"?",
+    "alternativas": ["Dracula", "Trevor Belmont", "Alucard", "Sypha Belnades"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0126",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual ator interpreta Billy Butcher em \"The Boys\"?",
+    "alternativas": ["Jack Quaid", "Antony Starr", "Jensen Ackles", "Karl Urban"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0127",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual série espanhola da Netflix se passa na escola Las Encinas?",
+    "alternativas": ["Elite", "Narcos", "Lupin", "La Casa de Papel"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0128",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual série da Netflix mostra um jogo infantil mortal com 456 participantes?",
+    "alternativas": ["Elite", "Round 6", "Dark", "Alice in Borderland"],
+    "correta": 1
   }
 ]
