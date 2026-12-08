@@ -50,8 +50,8 @@ const SOUND_NOTES: Record<SoundKind, SoundNote[]> = {
 export class SoundEngine {
   private context: AudioContext | null = null;
 
-  play(kind: SoundKind, enabled: boolean, volume = 1): void {
-    if (!enabled || volume <= 0) return;
+  play(kind: SoundKind, volume = 1): void {
+    if (volume <= 0) return;
     const level = Math.min(1, Math.max(0, volume));
     const AudioCtor = window.AudioContext
       ?? (window as typeof window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;

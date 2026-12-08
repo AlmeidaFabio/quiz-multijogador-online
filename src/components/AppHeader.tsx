@@ -2,11 +2,11 @@ import { THEME_OPTIONS } from '../config/presentation.ts';
 import type { AuthUser } from '../auth/useAuth.ts';
 import type { PresentationTheme } from '../types.ts';
 import { AccountMenu } from './AccountMenu.tsx';
-import { SoundIcon, ThemeIcon } from './icons.tsx';
+import { ThemeIcon } from './icons.tsx';
+import { VolumeControl } from './VolumeControl.tsx';
 
 type AppHeaderProps = {
   theme: PresentationTheme;
-  soundEnabled: boolean;
   volume: number;
   isThemeMenuOpen: boolean;
   authUser: AuthUser | null;
@@ -14,7 +14,6 @@ type AppHeaderProps = {
   onGoHome: () => void;
   onToggleThemeMenu: () => void;
   onSelectTheme: (theme: PresentationTheme) => void;
-  onToggleSound: () => void;
   onVolumeChange: (volume: number) => void;
   onLogin: () => void;
   onLogout: () => void;
@@ -22,7 +21,6 @@ type AppHeaderProps = {
 
 export function AppHeader({
   theme,
-  soundEnabled,
   volume,
   isThemeMenuOpen,
   authUser,
@@ -30,7 +28,6 @@ export function AppHeader({
   onGoHome,
   onToggleThemeMenu,
   onSelectTheme,
-  onToggleSound,
   onVolumeChange,
   onLogin,
   onLogout
@@ -72,30 +69,7 @@ export function AppHeader({
             ))}
           </div>
         </div>
-        <div className="sound-control">
-          <button
-            type="button"
-            className="settings-toggle"
-            aria-pressed={soundEnabled}
-            aria-label={soundEnabled ? 'Desativar sons' : 'Ativar sons'}
-            title={soundEnabled ? 'Desativar sons' : 'Ativar sons'}
-            onClick={onToggleSound}
-          >
-            <SoundIcon enabled={soundEnabled} /><span>Sons</span>
-          </button>
-          <input
-            className="volume-slider"
-            type="range"
-            min={0}
-            max={100}
-            step={1}
-            value={Math.round(volume * 100)}
-            aria-label="Volume geral"
-            aria-valuetext={`${Math.round(volume * 100)}%`}
-            title={`Volume geral: ${Math.round(volume * 100)}%`}
-            onChange={(event) => onVolumeChange(Number(event.target.value) / 100)}
-          />
-        </div>
+        <VolumeControl volume={volume} onChange={onVolumeChange} />
       </div>
     </header>
   );

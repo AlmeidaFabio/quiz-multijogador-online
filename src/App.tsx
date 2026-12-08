@@ -109,7 +109,6 @@ export default function App() {
     <main className="page-shell">
       <AppHeader
         theme={presentation.settings.theme}
-        soundEnabled={presentation.settings.soundEnabled}
         volume={presentation.settings.volume}
         isThemeMenuOpen={isThemeMenuOpen}
         authUser={auth.user}
@@ -117,7 +116,6 @@ export default function App() {
         onGoHome={game.backHome}
         onToggleThemeMenu={() => setIsThemeMenuOpen((open) => !open)}
         onSelectTheme={handleSelectTheme}
-        onToggleSound={presentation.toggleSound}
         onVolumeChange={presentation.changeVolume}
         onLogin={handleLogin}
         onLogout={() => void handleLogout()}

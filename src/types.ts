@@ -88,7 +88,6 @@ export type PresentationTheme = 'classic' | 'midnight' | 'neon';
 
 export type PresentationSettings = {
   theme: PresentationTheme;
-  soundEnabled: boolean;
   volume: number;
 };
 

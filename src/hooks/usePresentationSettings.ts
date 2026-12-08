@@ -10,8 +10,8 @@ export function usePresentationSettings() {
 
   const playSound = useCallback((kind: SoundKind) => {
     soundEngineRef.current ??= new SoundEngine();
-    soundEngineRef.current.play(kind, settings.soundEnabled, settings.volume);
-  }, [settings.soundEnabled, settings.volume]);
+    soundEngineRef.current.play(kind, settings.volume);
+  }, [settings.volume]);
 
   useEffect(() => {
     window.localStorage.setItem(PRESENTATION_STORAGE_KEY, JSON.stringify(settings));
@@ -23,17 +23,10 @@ export function usePresentationSettings() {
     setSettings((current) => ({ ...current, theme }));
   }, [playSound]);
 
-  const toggleSound = useCallback(() => {
-    playSound('click');
-    setSettings((current) => current.soundEnabled
-      ? { ...current, soundEnabled: false }
-      : { ...current, soundEnabled: true, volume: current.volume > 0 ? current.volume : 1 });
-  }, [playSound]);
-
   const changeVolume = useCallback((value: number) => {
     const volume = Math.min(1, Math.max(0, value));
-    setSettings((current) => ({ ...current, volume, soundEnabled: volume > 0 }));
+    setSettings((current) => ({ ...current, volume }));
   }, []);
 
-  return { settings, playSound, selectTheme, toggleSound, changeVolume };
+  return { settings, playSound, selectTheme, changeVolume };
 }
