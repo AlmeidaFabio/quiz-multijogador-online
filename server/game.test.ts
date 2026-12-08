@@ -151,15 +151,22 @@ test('accepts Google profile photos but rejects other image hosts', () => {
 });
 
 test('rejects an invalid nickname and impossible question configuration', () => {
-  const filmesCount = questionBank.filter((question) => question.categoria === 'Filmes').length;
+  const counts = new Map<string, number>();
+  for (const question of questionBank) {
+    counts.set(question.categoria, (counts.get(question.categoria) ?? 0) + 1);
+  }
+  const [smallestCategory, smallestCount] = [...counts.entries()]
+    .sort((left, right) => left[1] - right[1])[0];
+  assert.ok(smallestCount < 30, 'A categoria de teste precisa ter menos de 30 perguntas.');
+
   assert.throws(() => createRoom({
-    categories: ['Filmes'],
-    questionCount: filmesCount + 1,
+    categories: [smallestCategory],
+    questionCount: smallestCount + 1,
     timePerQuestionSeconds: 10,
     nickname: 'Player'
-  }), new RegExp(`apenas ${filmesCount} perguntas disponíveis`));
+  }), new RegExp(`apenas ${smallestCount} perguntas disponíveis`));
   assert.throws(() => createRoom({
-    categories: ['Filmes'],
+    categories: [smallestCategory],
     questionCount: 5,
     timePerQuestionSeconds: 10,
     nickname: ' x'
