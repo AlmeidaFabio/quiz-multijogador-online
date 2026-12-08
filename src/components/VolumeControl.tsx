@@ -76,7 +76,7 @@ export function VolumeControl({ volume, onChange }: VolumeControlProps) {
         title="Ajustar volume"
         onClick={openVolume}
       >
-        <SoundIcon enabled={volume > 0} /><span>Sons</span>
+        <SoundIcon enabled={volume > 0} />
       </button>
       {isOpen && (
         <div className="volume-popover" id="volume-panel" role="group" aria-label="Volume geral">
