@@ -190,5 +190,85 @@
     "enunciado": "O som não se propaga no vácuo.",
     "alternativas": ["Verdadeiro", "Falso"],
     "correta": 0
+  },
+  {
+    "id": "cie-0025",
+    "categoria": "Ciências",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o símbolo químico do ouro?",
+    "alternativas": ["Fe", "Cu", "Ag", "Au"],
+    "correta": 3
+  },
+  {
+    "id": "cie-0026",
+    "categoria": "Ciências",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual planeta é conhecido como planeta vermelho?",
+    "alternativas": ["Júpiter", "Vênus", "Mercúrio", "Marte"],
+    "correta": 3
+  },
+  {
+    "id": "cie-0027",
+    "categoria": "Ciências",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o principal gás que compõe a atmosfera terrestre?",
+    "alternativas": ["Gás carbônico", "Oxigênio", "Argônio", "Nitrogênio"],
+    "correta": 3
+  },
+  {
+    "id": "cie-0028",
+    "categoria": "Ciências",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual estrutura da célula contém o material genético?",
+    "alternativas": ["Citoplasma", "Ribossomo", "Núcleo", "Membrana plasmática"],
+    "correta": 2
+  },
+  {
+    "id": "cie-0029",
+    "categoria": "Ciências",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é a fórmula química do gás carbônico?",
+    "alternativas": ["CO2", "CO", "O2", "H2O"],
+    "correta": 0
+  },
+  {
+    "id": "cie-0030",
+    "categoria": "Ciências",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "A Lua é o único satélite natural da Terra.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "cie-0031",
+    "categoria": "Ciências",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O átomo é formado apenas por prótons e elétrons.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "cie-0032",
+    "categoria": "Ciências",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o maior órgão interno do corpo humano?",
+    "alternativas": ["Estômago", "Fígado", "Coração", "Pulmão"],
+    "correta": 1
+  },
+  {
+    "id": "cie-0033",
+    "categoria": "Ciências",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual cientista formulou a lei da gravitação universal?",
+    "alternativas": ["Nikola Tesla", "Galileu Galilei", "Albert Einstein", "Isaac Newton"],
+    "correta": 3
+  },
+  {
+    "id": "cie-0034",
+    "categoria": "Ciências",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o pH de uma solução neutra?",
+    "alternativas": ["0", "7", "14", "5"],
+    "correta": 1
   }
 ]

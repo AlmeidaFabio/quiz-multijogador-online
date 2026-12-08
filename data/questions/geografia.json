@@ -142,5 +142,85 @@
     "enunciado": "Em qual continente fica o deserto do Atacama?",
     "alternativas": ["África", "Ásia", "América do Sul", "Oceania"],
     "correta": 2
+  },
+  {
+    "id": "geo-0019",
+    "categoria": "Geografia",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é a capital de Portugal?",
+    "alternativas": ["Madri", "Coimbra", "Lisboa", "Porto"],
+    "correta": 2
+  },
+  {
+    "id": "geo-0020",
+    "categoria": "Geografia",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o maior país do mundo em área territorial?",
+    "alternativas": ["Estados Unidos", "China", "Canadá", "Rússia"],
+    "correta": 3
+  },
+  {
+    "id": "geo-0021",
+    "categoria": "Geografia",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual país fica a Torre Eiffel?",
+    "alternativas": ["Espanha", "Bélgica", "França", "Itália"],
+    "correta": 2
+  },
+  {
+    "id": "geo-0022",
+    "categoria": "Geografia",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual oceano banha a costa oeste da América do Sul?",
+    "alternativas": ["Pacífico", "Ártico", "Atlântico", "Índico"],
+    "correta": 0
+  },
+  {
+    "id": "geo-0023",
+    "categoria": "Geografia",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é a capital da Itália?",
+    "alternativas": ["Milão", "Turim", "Nápoles", "Roma"],
+    "correta": 3
+  },
+  {
+    "id": "geo-0024",
+    "categoria": "Geografia",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual continente tem o maior número de países?",
+    "alternativas": ["Europa", "América", "Ásia", "África"],
+    "correta": 3
+  },
+  {
+    "id": "geo-0025",
+    "categoria": "Geografia",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "A linha do Equador atravessa o território argentino.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "geo-0026",
+    "categoria": "Geografia",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "A Groenlândia é a maior ilha do mundo.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "geo-0027",
+    "categoria": "Geografia",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é a capital da Alemanha?",
+    "alternativas": ["Frankfurt", "Berlim", "Munique", "Hamburgo"],
+    "correta": 1
+  },
+  {
+    "id": "geo-0028",
+    "categoria": "Geografia",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é a capital do Chile?",
+    "alternativas": ["Santiago", "Valparaíso", "Lima", "Buenos Aires"],
+    "correta": 0
   }
 ]

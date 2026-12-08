@@ -142,5 +142,85 @@
     "enunciado": "Qual série de animação tem Finn e seu cão Jake?",
     "alternativas": ["Hora de Aventura", "Steven Universo", "Gravity Falls", "As Meninas Superpoderosas"],
     "correta": 0
+  },
+  {
+    "id": "ser-0019",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em 'The Boys', qual empresa gerencia os super-heróis?",
+    "alternativas": ["Stark Industries", "Wayne Enterprises", "Umbrella Corporation", "Vought International"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0020",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em 'The Mandalorian', qual é o nome do personagem conhecido como 'Baby Yoda'?",
+    "alternativas": ["Ahsoka Tano", "Boba Fett", "Din Djarin", "Grogu"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0021",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em 'Breaking Bad', qual é o nome do parceiro de Walter White?",
+    "alternativas": ["Saul Goodman", "Hank Schrader", "Gus Fring", "Jesse Pinkman"],
+    "correta": 3
+  },
+  {
+    "id": "ser-0022",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual série se passa em torno de um assalto à Casa da Moeda da Espanha?",
+    "alternativas": ["Narcos", "La Casa de Papel", "Lupin", "Elite"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0023",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em 'Succession', qual é o nome do patriarca da família Roy?",
+    "alternativas": ["Kendall Roy", "Logan Roy", "Waystar Roy", "Roman Roy"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0024",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual série acompanha médicos do hospital Grey Sloan Memorial?",
+    "alternativas": ["Grey's Anatomy", "ER", "Chicago Med", "House"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0025",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "A série 'Friends' tem oito personagens principais.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0026",
+    "categoria": "Séries",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'Game of Thrones' foi produzida pela HBO.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "ser-0027",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual série de animação tem os personagens Rick e Morty?",
+    "alternativas": ["Rick and Morty", "BoJack Horseman", "Archer", "Futurama"],
+    "correta": 0
+  },
+  {
+    "id": "ser-0028",
+    "categoria": "Séries",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual série da Apple TV+ acompanha um treinador de futebol americano contratado para treinar um time inglês?",
+    "alternativas": ["Severance", "Ted Lasso", "Friday Night Lights", "The Morning Show"],
+    "correta": 1
   }
 ]

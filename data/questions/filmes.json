@@ -142,5 +142,85 @@
     "enunciado": "Quem dirigiu 'E.T. — O Extraterrestre'?",
     "alternativas": ["George Lucas", "Steven Spielberg", "James Cameron", "Tim Burton"],
     "correta": 1
+  },
+  {
+    "id": "fil-0019",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem dirigiu 'Jurassic Park' (1993)?",
+    "alternativas": ["James Cameron", "Ridley Scott", "George Lucas", "Steven Spielberg"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0020",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual atriz interpretou Hermione Granger na saga 'Harry Potter'?",
+    "alternativas": ["Keira Knightley", "Natalie Portman", "Emma Watson", "Emma Stone"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0021",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em 'O Poderoso Chefão', qual é o nome da família mafiosa principal?",
+    "alternativas": ["Soprano", "Corleone", "Tattaglia", "Barzini"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0022",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual diretor é conhecido por dirigir 'A Origem' e 'Interestelar'?",
+    "alternativas": ["Denis Villeneuve", "Christopher Nolan", "David Fincher", "Martin Scorsese"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0023",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem interpretou Jack Dawson em 'Titanic'?",
+    "alternativas": ["Johnny Depp", "Tom Cruise", "Leonardo DiCaprio", "Brad Pitt"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0024",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em 'A Viagem de Chihiro', qual é o nome da protagonista?",
+    "alternativas": ["Ponyo", "Totoro", "Chihiro", "Kiki"],
+    "correta": 2
+  },
+  {
+    "id": "fil-0025",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'O Iluminado' foi dirigido por Alfred Hitchcock.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "fil-0026",
+    "categoria": "Filmes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'Cidadão Kane' foi lançado em 1941.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "fil-0027",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do vilão principal de 'Vingadores: Ultimato'?",
+    "alternativas": ["Loki", "Kang", "Ultron", "Thanos"],
+    "correta": 3
+  },
+  {
+    "id": "fil-0028",
+    "categoria": "Filmes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual filme da Disney tem a canção 'Let It Go'?",
+    "alternativas": ["Frozen", "Valente", "Enrolados", "Moana"],
+    "correta": 0
   }
 ]

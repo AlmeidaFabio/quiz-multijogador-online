@@ -142,5 +142,85 @@
     "enunciado": "O hino nacional do Brasil tem música de Francisco Manuel da Silva.",
     "alternativas": ["Verdadeiro", "Falso"],
     "correta": 0
+  },
+  {
+    "id": "mus-0019",
+    "categoria": "Música",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual cantor é conhecido como o 'Rei do Rock'?",
+    "alternativas": ["Little Richard", "Elvis Presley", "Chuck Berry", "John Lennon"],
+    "correta": 1
+  },
+  {
+    "id": "mus-0020",
+    "categoria": "Música",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual banda britânica lançou a canção 'Hey Jude'?",
+    "alternativas": ["Queen", "The Rolling Stones", "Pink Floyd", "The Beatles"],
+    "correta": 3
+  },
+  {
+    "id": "mus-0021",
+    "categoria": "Música",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quantas notas tem uma escala diatônica?",
+    "alternativas": ["7", "12", "5", "8"],
+    "correta": 0
+  },
+  {
+    "id": "mus-0022",
+    "categoria": "Música",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual compositor escreveu 'Eine kleine Nachtmusik'?",
+    "alternativas": ["Wolfgang Amadeus Mozart", "Ludwig van Beethoven", "Franz Schubert", "Johann Sebastian Bach"],
+    "correta": 0
+  },
+  {
+    "id": "mus-0023",
+    "categoria": "Música",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o maior instrumento de cordas da família do violino?",
+    "alternativas": ["Violino", "Violoncelo", "Viola", "Contrabaixo"],
+    "correta": 3
+  },
+  {
+    "id": "mus-0024",
+    "categoria": "Música",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem compôs a 'Sinfonia do Novo Mundo'?",
+    "alternativas": ["Gustav Mahler", "Johannes Brahms", "Pyotr Tchaikovsky", "Antonín Dvořák"],
+    "correta": 3
+  },
+  {
+    "id": "mus-0025",
+    "categoria": "Música",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "A guitarra elétrica foi desenvolvida no século XIX.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "mus-0026",
+    "categoria": "Música",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O jazz surgiu nos Estados Unidos.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "mus-0027",
+    "categoria": "Música",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual artista lançou o álbum 'Lemonade'?",
+    "alternativas": ["Taylor Swift", "Rihanna", "Beyoncé", "Adele"],
+    "correta": 2
+  },
+  {
+    "id": "mus-0028",
+    "categoria": "Música",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual gênero musical jamaicano ficou associado a Bob Marley?",
+    "alternativas": ["Calipso", "Ska", "Salsa", "Reggae"],
+    "correta": 3
   }
 ]

@@ -142,5 +142,85 @@
     "enunciado": "Em qual esporte se usa um taco para acertar uma bola em buracos no campo?",
     "alternativas": ["Golfe", "Sinuca", "Beisebol", "Críquete"],
     "correta": 0
+  },
+  {
+    "id": "esp-0019",
+    "categoria": "Esportes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quantos jogadores de cada equipe ficam em quadra em uma partida de basquete?",
+    "alternativas": ["5", "6", "7", "4"],
+    "correta": 0
+  },
+  {
+    "id": "esp-0020",
+    "categoria": "Esportes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual torneio de tênis é disputado em Paris?",
+    "alternativas": ["Australian Open", "US Open", "Wimbledon", "Roland Garros"],
+    "correta": 3
+  },
+  {
+    "id": "esp-0021",
+    "categoria": "Esportes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual esporte os atletas usam florete, espada ou sabre?",
+    "alternativas": ["Esgrima", "Arco e flecha", "Halterofilismo", "Taekwondo"],
+    "correta": 0
+  },
+  {
+    "id": "esp-0022",
+    "categoria": "Esportes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual seleção venceu a Copa do Mundo de 2022?",
+    "alternativas": ["Alemanha", "Argentina", "França", "Brasil"],
+    "correta": 1
+  },
+  {
+    "id": "esp-0023",
+    "categoria": "Esportes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em quantos períodos é dividida uma partida da NBA?",
+    "alternativas": ["4", "5", "3", "2"],
+    "correta": 0
+  },
+  {
+    "id": "esp-0024",
+    "categoria": "Esportes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Uma partida de vôlei de praia é disputada por duas equipes de três jogadores.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "esp-0025",
+    "categoria": "Esportes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o comprimento de uma piscina olímpica?",
+    "alternativas": ["50 metros", "75 metros", "100 metros", "25 metros"],
+    "correta": 0
+  },
+  {
+    "id": "esp-0026",
+    "categoria": "Esportes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quantos jogadores de cada equipe ficam em quadra no handebol?",
+    "alternativas": ["5", "6", "11", "7"],
+    "correta": 3
+  },
+  {
+    "id": "esp-0027",
+    "categoria": "Esportes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da principal competição europeia de clubes de futebol?",
+    "alternativas": ["Copa do Mundo de Clubes", "Copa Libertadores", "Premier League", "Liga dos Campeões da UEFA"],
+    "correta": 3
+  },
+  {
+    "id": "esp-0028",
+    "categoria": "Esportes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual país o judô foi criado?",
+    "alternativas": ["China", "Coreia do Sul", "Japão", "Tailândia"],
+    "correta": 2
   }
 ]

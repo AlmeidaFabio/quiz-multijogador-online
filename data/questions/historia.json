@@ -190,5 +190,85 @@
     "enunciado": "A Lei Áurea aboliu a escravidão no Brasil em 1888.",
     "alternativas": ["Verdadeiro", "Falso"],
     "correta": 0
+  },
+  {
+    "id": "his-0025",
+    "categoria": "História",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual líder venezuelano ficou conhecido como 'El Libertador'?",
+    "alternativas": ["Simón Bolívar", "Pancho Villa", "José de San Martín", "Emiliano Zapata"],
+    "correta": 0
+  },
+  {
+    "id": "his-0026",
+    "categoria": "História",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em que ano começou a Primeira Guerra Mundial?",
+    "alternativas": ["1918", "1905", "1939", "1914"],
+    "correta": 3
+  },
+  {
+    "id": "his-0027",
+    "categoria": "História",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem foi o primeiro presidente dos Estados Unidos?",
+    "alternativas": ["Abraham Lincoln", "John Adams", "Thomas Jefferson", "George Washington"],
+    "correta": 3
+  },
+  {
+    "id": "his-0028",
+    "categoria": "História",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em que ano ocorreu a queda do Império Romano do Ocidente?",
+    "alternativas": ["1492", "1453", "800", "476"],
+    "correta": 3
+  },
+  {
+    "id": "his-0029",
+    "categoria": "História",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual revolução derrubou o czar Nicolau II na Rússia?",
+    "alternativas": ["Revolução Industrial", "Revolução Russa", "Revolução Cubana", "Revolução Francesa"],
+    "correta": 1
+  },
+  {
+    "id": "his-0030",
+    "categoria": "História",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "A Declaração de Independência dos Estados Unidos foi adotada em 1789.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "his-0031",
+    "categoria": "História",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O Brasil foi colônia de Portugal por mais de 300 anos.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "his-0032",
+    "categoria": "História",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual civilização pré-colombiana construiu Machu Picchu?",
+    "alternativas": ["Olmeca", "Asteca", "Inca", "Maia"],
+    "correta": 2
+  },
+  {
+    "id": "his-0033",
+    "categoria": "História",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem foi o líder sul-africano que se tornou presidente após o fim do Apartheid?",
+    "alternativas": ["Kwame Nkrumah", "Desmond Tutu", "Nelson Mandela", "Thabo Mbeki"],
+    "correta": 2
+  },
+  {
+    "id": "his-0034",
+    "categoria": "História",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual foi o nome do programa dos EUA para reconstruir a Europa após a Segunda Guerra?",
+    "alternativas": ["New Deal", "Plano Marshall", "Doutrina Truman", "Plano Quinquenal"],
+    "correta": 1
   }
 ]

@@ -198,5 +198,85 @@
     "enunciado": "Qual é o nome da inteligência artificial de '2001: Uma Odisseia no Espaço'?",
     "alternativas": ["HAL 9000", "Skynet", "GLaDOS", "Jarvis"],
     "correta": 0
+  },
+  {
+    "id": "ner-0026",
+    "categoria": "Super Nerd",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do alter ego do Batman?",
+    "alternativas": ["Clark Kent", "Peter Parker", "Tony Stark", "Bruce Wayne"],
+    "correta": 3
+  },
+  {
+    "id": "ner-0027",
+    "categoria": "Super Nerd",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do martelo de Thor na mitologia nórdica e nos quadrinhos?",
+    "alternativas": ["Excalibur", "Mjolnir", "Gungnir", "Aegis"],
+    "correta": 1
+  },
+  {
+    "id": "ner-0028",
+    "categoria": "Super Nerd",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da empresa de tecnologia fundada por Tony Stark?",
+    "alternativas": ["LexCorp", "Stark Industries", "Wayne Enterprises", "Oscorp"],
+    "correta": 1
+  },
+  {
+    "id": "ner-0029",
+    "categoria": "Super Nerd",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do planeta natal de Superman?",
+    "alternativas": ["Oa", "Asgard", "Apokolips", "Krypton"],
+    "correta": 3
+  },
+  {
+    "id": "ner-0030",
+    "categoria": "Super Nerd",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em 'Star Wars', qual mestre Jedi entrega a Luke seu primeiro sabre de luz?",
+    "alternativas": ["Obi-Wan Kenobi", "Qui-Gon Jinn", "Mace Windu", "Yoda"],
+    "correta": 0
+  },
+  {
+    "id": "ner-0031",
+    "categoria": "Super Nerd",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual hobbit acompanha Frodo até Mordor?",
+    "alternativas": ["Meriadoc Brandybuck", "Peregrin Took", "Samwise Gamgee", "Bilbo Baggins"],
+    "correta": 2
+  },
+  {
+    "id": "ner-0032",
+    "categoria": "Super Nerd",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual cientista foi a primeira mulher a ganhar um Prêmio Nobel de Física?",
+    "alternativas": ["Lise Meitner", "Rosalind Franklin", "Marie Curie", "Ada Lovelace"],
+    "correta": 2
+  },
+  {
+    "id": "ner-0033",
+    "categoria": "Super Nerd",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da moeda de ouro usada no mundo de Harry Potter?",
+    "alternativas": ["Galeão", "Knuts", "Gringotes", "Sickle"],
+    "correta": 0
+  },
+  {
+    "id": "ner-0034",
+    "categoria": "Super Nerd",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O Sputnik 1 foi o segundo satélite artificial lançado ao espaço.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "ner-0035",
+    "categoria": "Super Nerd",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual computador pessoal a Apple lançou em 1984?",
+    "alternativas": ["Lisa", "Apple II", "Macintosh", "iMac"],
+    "correta": 2
   }
 ]

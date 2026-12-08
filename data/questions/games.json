@@ -190,5 +190,85 @@
     "enunciado": "Em 'Pokémon Red' e 'Blue', qual professor entrega o primeiro Pokémon ao jogador?",
     "alternativas": ["Professor Elm", "Professor Oak", "Professor Birch", "Professor Rowan"],
     "correta": 1
+  },
+  {
+    "id": "gam-0025",
+    "categoria": "Games",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista da série 'Halo'?",
+    "alternativas": ["Cortana", "Arbiter", "Sgt. Johnson", "Master Chief"],
+    "correta": 3
+  },
+  {
+    "id": "gam-0026",
+    "categoria": "Games",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em 'Minecraft', qual criatura verde explode ao se aproximar do jogador?",
+    "alternativas": ["Enderman", "Esqueleto", "Creeper", "Zumbi"],
+    "correta": 2
+  },
+  {
+    "id": "gam-0027",
+    "categoria": "Games",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual estúdio desenvolveu 'Elden Ring'?",
+    "alternativas": ["Capcom", "FromSoftware", "Bethesda", "CD Projekt Red"],
+    "correta": 1
+  },
+  {
+    "id": "gam-0028",
+    "categoria": "Games",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em 'The Legend of Zelda: Ocarina of Time', qual instrumento Link toca?",
+    "alternativas": ["Lira", "Ocarina", "Flauta", "Violão"],
+    "correta": 1
+  },
+  {
+    "id": "gam-0029",
+    "categoria": "Games",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual empresa desenvolveu 'Valorant'?",
+    "alternativas": ["Riot Games", "Blizzard", "Epic Games", "Valve"],
+    "correta": 0
+  },
+  {
+    "id": "gam-0030",
+    "categoria": "Games",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de 'Devil May Cry'?",
+    "alternativas": ["Dante", "Kratos", "Nero", "Vergil"],
+    "correta": 0
+  },
+  {
+    "id": "gam-0031",
+    "categoria": "Games",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O PlayStation 5 foi lançado em 2019.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "gam-0032",
+    "categoria": "Games",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O jogo 'Tetris' foi criado na União Soviética.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "gam-0033",
+    "categoria": "Games",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual empresa comprou a Mojang, criadora de 'Minecraft', em 2014?",
+    "alternativas": ["Nintendo", "Sony", "Epic Games", "Microsoft"],
+    "correta": 3
+  },
+  {
+    "id": "gam-0034",
+    "categoria": "Games",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da princesa que Mario costuma resgatar?",
+    "alternativas": ["Daisy", "Peach", "Rosalina", "Zelda"],
+    "correta": 1
   }
 ]
