@@ -53,6 +53,7 @@
   .theme-option { width: 38px; height: 38px; }
   .settings-toggle { min-height: 38px; padding: 0 11px; }
   .settings-toggle span { display: none; }
+  .volume-slider { width: 62px; }
   .account-name { display: none; }
   .account-button { padding: 4px; }
   .account-login span { display: none; }
@@ -93,6 +94,7 @@
 @media (max-width: 560px) {
   .content { width: 92vw; padding: 24px 0 34px; }
   .topbar-actions { flex-wrap: nowrap; }
+  .volume-slider { width: 50px; }
   .brand { min-width: 0; }
   .brand span:last-child { max-width: 120px; overflow: hidden; text-overflow: ellipsis; }
   .hero-copy h1 { font-size: 38px; }
@@ -151,4 +153,5 @@
 @media (max-width: 340px) {
   .topbar { padding: 8px 10px; }
   .brand span:last-child { display: none; }
+  .volume-slider { width: 44px; }
 }

@@ -110,6 +110,7 @@ export default function App() {
       <AppHeader
         theme={presentation.settings.theme}
         soundEnabled={presentation.settings.soundEnabled}
+        volume={presentation.settings.volume}
         isThemeMenuOpen={isThemeMenuOpen}
         authUser={auth.user}
         authEnabled={auth.enabled}
@@ -117,6 +118,7 @@ export default function App() {
         onToggleThemeMenu={() => setIsThemeMenuOpen((open) => !open)}
         onSelectTheme={handleSelectTheme}
         onToggleSound={presentation.toggleSound}
+        onVolumeChange={presentation.changeVolume}
         onLogin={handleLogin}
         onLogout={() => void handleLogout()}
       />

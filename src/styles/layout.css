@@ -98,6 +98,17 @@
 .settings-toggle[aria-pressed='false'] { color: var(--muted); }
 .settings-toggle[aria-pressed='false'] svg { color: var(--muted); }
 
+.sound-control { display: inline-flex; align-items: center; gap: 7px; }
+.volume-slider {
+  width: 78px;
+  height: 18px;
+  margin: 0;
+  flex: none;
+  accent-color: var(--accent-3);
+  cursor: pointer;
+}
+.volume-slider:focus-visible { outline: 2px solid var(--accent-3); outline-offset: 4px; border-radius: 999px; }
+
 .account-menu-wrap { position: relative; }
 .account-button {
   display: inline-flex;

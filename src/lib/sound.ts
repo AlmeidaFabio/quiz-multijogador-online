@@ -50,8 +50,9 @@ const SOUND_NOTES: Record<SoundKind, SoundNote[]> = {
 export class SoundEngine {
   private context: AudioContext | null = null;
 
-  play(kind: SoundKind, enabled: boolean): void {
-    if (!enabled) return;
+  play(kind: SoundKind, enabled: boolean, volume = 1): void {
+    if (!enabled || volume <= 0) return;
+    const level = Math.min(1, Math.max(0, volume));
     const AudioCtor = window.AudioContext
       ?? (window as typeof window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
     if (!AudioCtor || typeof AudioCtor !== 'function') return;
@@ -75,7 +76,7 @@ export class SoundEngine {
         oscillator.frequency.exponentialRampToValueAtTime(note.slideTo, noteEnd);
       }
       gainNode.gain.setValueAtTime(0.0001, noteStart);
-      gainNode.gain.exponentialRampToValueAtTime(note.volume ?? 0.03, noteStart + 0.012);
+      gainNode.gain.exponentialRampToValueAtTime(Math.max(0.0001, (note.volume ?? 0.03) * level), noteStart + 0.012);
       gainNode.gain.exponentialRampToValueAtTime(0.0001, noteEnd);
       oscillator.connect(gainNode);
       gainNode.connect(context.destination);

@@ -7,6 +7,7 @@ import { SoundIcon, ThemeIcon } from './icons.tsx';
 type AppHeaderProps = {
   theme: PresentationTheme;
   soundEnabled: boolean;
+  volume: number;
   isThemeMenuOpen: boolean;
   authUser: AuthUser | null;
   authEnabled: boolean;
@@ -14,6 +15,7 @@ type AppHeaderProps = {
   onToggleThemeMenu: () => void;
   onSelectTheme: (theme: PresentationTheme) => void;
   onToggleSound: () => void;
+  onVolumeChange: (volume: number) => void;
   onLogin: () => void;
   onLogout: () => void;
 };
@@ -21,6 +23,7 @@ type AppHeaderProps = {
 export function AppHeader({
   theme,
   soundEnabled,
+  volume,
   isThemeMenuOpen,
   authUser,
   authEnabled,
@@ -28,6 +31,7 @@ export function AppHeader({
   onToggleThemeMenu,
   onSelectTheme,
   onToggleSound,
+  onVolumeChange,
   onLogin,
   onLogout
 }: AppHeaderProps) {
@@ -68,16 +72,30 @@ export function AppHeader({
             ))}
           </div>
         </div>
-        <button
-          type="button"
-          className="settings-toggle"
-          aria-pressed={soundEnabled}
-          aria-label={soundEnabled ? 'Desativar sons' : 'Ativar sons'}
-          title={soundEnabled ? 'Desativar sons' : 'Ativar sons'}
-          onClick={onToggleSound}
-        >
-          <SoundIcon enabled={soundEnabled} /><span>Sons</span>
-        </button>
+        <div className="sound-control">
+          <button
+            type="button"
+            className="settings-toggle"
+            aria-pressed={soundEnabled}
+            aria-label={soundEnabled ? 'Desativar sons' : 'Ativar sons'}
+            title={soundEnabled ? 'Desativar sons' : 'Ativar sons'}
+            onClick={onToggleSound}
+          >
+            <SoundIcon enabled={soundEnabled} /><span>Sons</span>
+          </button>
+          <input
+            className="volume-slider"
+            type="range"
+            min={0}
+            max={100}
+            step={1}
+            value={Math.round(volume * 100)}
+            aria-label="Volume geral"
+            aria-valuetext={`${Math.round(volume * 100)}%`}
+            title={`Volume geral: ${Math.round(volume * 100)}%`}
+            onChange={(event) => onVolumeChange(Number(event.target.value) / 100)}
+          />
+        </div>
       </div>
     </header>
   );
