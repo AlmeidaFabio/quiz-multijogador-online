@@ -358,5 +358,805 @@
     "enunciado": "O mangá 'One Piece' é escrito por Eiichiro Oda.",
     "alternativas": ["Falso", "Verdadeiro"],
     "correta": 1
+  },
+  {
+    "id": "ani-0046",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da raposa de nove caudas selada em Naruto Uzumaki?",
+    "alternativas": ["Matatabi", "Gyuki", "Shukaku", "Kurama"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0047",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do principal rival e melhor amigo de Naruto?",
+    "alternativas": ["Neji Hyuga", "Shikamaru Nara", "Sasuke Uchiha", "Gaara"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0048",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do Kazekage da Vila da Areia que se torna aliado de Naruto?",
+    "alternativas": ["Shikamaru", "Gaara", "Temari", "Kankuro"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0049",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual técnica de Naruto cria cópias dele mesmo?",
+    "alternativas": ["Clones das Sombras", "Rasengan", "Chidori", "Amaterasu"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0050",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual organização criminosa caça jinchuuriki em 'Naruto Shippuden'?",
+    "alternativas": ["Raiz", "Akatsuki", "Espada dos Sete", "ANBU"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0051",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é a vila de origem de Gaara?",
+    "alternativas": ["Vila da Névoa", "Vila da Nuvem", "Vila da Areia", "Vila da Folha"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0052",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual sannin treina Naruto durante a série?",
+    "alternativas": ["Orochimaru", "Tsunade", "Kakashi", "Jiraiya"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0053",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O Sharingan é uma habilidade ocular do clã Hyuga.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0054",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da principal protagonista feminina do Time 7?",
+    "alternativas": ["Hinata Hyuga", "Tenten", "Sakura Haruno", "Ino Yamanaka"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0055",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do pai de Naruto?",
+    "alternativas": ["Jiraiya", "Kakashi Hatake", "Minato Namikaze", "Hiruzen Sarutobi"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0056",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da arqueóloga da tripulação do Chapéu de Palha?",
+    "alternativas": ["Boa Hancock", "Nami", "Nico Robin", "Vivi"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0057",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do cozinheiro da tripulação do Chapéu de Palha?",
+    "alternativas": ["Usopp", "Sanji", "Jinbe", "Franky"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0058",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do atirador da tripulação do Chapéu de Palha?",
+    "alternativas": ["Sanji", "Brook", "Usopp", "Chopper"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0059",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do músico esqueleto da tripulação do Chapéu de Palha?",
+    "alternativas": ["Usopp", "Jinbe", "Franky", "Brook"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0060",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do avô de Luffy?",
+    "alternativas": ["Gol D. Roger", "Shanks", "Monkey D. Garp", "Monkey D. Dragon"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0061",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do irmão adotivo de Luffy que morre em Marineford?",
+    "alternativas": ["Koby", "Trafalgar Law", "Portgas D. Ace", "Sabo"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0062",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do Yonkou que deu a Luffy seu chapéu de palha?",
+    "alternativas": ["Kaido", "Big Mom", "Shanks", "Barba Branca"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0063",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O Thousand Sunny foi o primeiro navio da tripulação de Luffy.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0064",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do filho mais velho de Goku?",
+    "alternativas": ["Goten", "Gohan", "Trunks", "Piccolo"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0065",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do filho mais novo de Goku?",
+    "alternativas": ["Goten", "Pan", "Trunks", "Gohan"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0066",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do deus da destruição do Universo 7 em 'Dragon Ball Super'?",
+    "alternativas": ["Champa", "Zeno", "Beerus", "Whis"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0067",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da transformação loira de Goku?",
+    "alternativas": ["Ultra Instinto", "Kaioken", "Super Saiyajin Blue", "Super Saiyajin"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0068",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do androide criado pelo Dr. Gero que absorve outros androides?",
+    "alternativas": ["Babidi", "Majin Boo", "Cell", "Freeza"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0069",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do imperador do mal que destrói o planeta Vegeta?",
+    "alternativas": ["Cell", "Freeza", "Beerus", "Majin Boo"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0070",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da esposa de Goku?",
+    "alternativas": ["Videl", "Chi-Chi", "Android 18", "Bulma"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0071",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O Kamehameha é um golpe de energia usado por Goku.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0072",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do shinigami que ajuda Misa Amane em 'Death Note'?",
+    "alternativas": ["Sidoh", "Ryuk", "Rem", "Jealous"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0073",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da ídolo que recebe um Death Note e se apaixona por Light?",
+    "alternativas": ["Misa Amane", "Naomi Misora", "Kiyomi Takada", "Sayu Yagami"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0074",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do pai de Light Yagami?",
+    "alternativas": ["Near", "L Lawliet", "Soichiro Yagami", "Matsuda"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0075",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do jovem detetive que sucede L na investigação de Kira?",
+    "alternativas": ["Aizawa", "Mello", "Near", "Matsuda"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0076",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O Death Note mata uma pessoa quando seu nome é escrito e o usuário conhece seu rosto.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0077",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da irmã adotiva de Eren Yeager?",
+    "alternativas": ["Historia Reiss", "Annie Leonhart", "Mikasa Ackerman", "Sasha Blouse"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0078",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do melhor amigo de Eren que sonha em ver o mar?",
+    "alternativas": ["Jean Kirstein", "Erwin Smith", "Armin Arlert", "Connie Springer"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0079",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da organização militar que luta contra os titãs?",
+    "alternativas": ["Brigada de Treinamento", "Polícia Militar", "Tropa de Exploração", "Guarda Real"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0080",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do Titã Blindado?",
+    "alternativas": ["Bertholdt Hoover", "Zeke Yeager", "Reiner Braun", "Annie Leonhart"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0081",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da cidade onde Eren vive no início de 'Attack on Titan'?",
+    "alternativas": ["Liberio", "Shiganshina", "Stohess", "Trost"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0082",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Os titãs de 'Attack on Titan' são humanos transformados.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0083",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual respiração Tanjiro aprende com Urokodaki em 'Demon Slayer'?",
+    "alternativas": ["Respiração do Trovão", "Respiração do Fogo", "Respiração da Água", "Respiração da Pedra"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0084",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do Pilar da Chama que treina Tanjiro?",
+    "alternativas": ["Kyojuro Rengoku", "Muichiro Tokito", "Giyu Tomioka", "Sanemi Shinazugawa"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0085",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do demônio principal de 'Demon Slayer'?",
+    "alternativas": ["Muzan Kibutsuji", "Akaza", "Doma", "Kokushibo"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0086",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da lâmina usada pelos caçadores de demônios?",
+    "alternativas": ["Zanpakuto", "Kunai", "Katana", "Nichirin"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0087",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do amigo de Tanjiro que usa uma máscara de javali?",
+    "alternativas": ["Zenitsu Agatsuma", "Genya Shinazugawa", "Inosuke Hashibira", "Giyu Tomioka"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0088",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do amigo de Tanjiro que é um espadachim medroso?",
+    "alternativas": ["Inosuke Hashibira", "Zenitsu Agatsuma", "Genya Shinazugawa", "Murata"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0089",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do maior herói e Símbolo da Paz em 'My Hero Academia'?",
+    "alternativas": ["All Might", "Endeavor", "Hawks", "Best Jeanist"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0090",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da escola de heróis que Izuku frequenta?",
+    "alternativas": ["U.A. High School", "Shiketsu High School", "Seiai Academy", "Ketsubutsu Academy"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0091",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do Quirk de Katsuki Bakugo?",
+    "alternativas": ["Endurecimento", "Chamas", "Explosão", "Telecinese"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0092",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do líder da Liga dos Vilões em 'My Hero Academia'?",
+    "alternativas": ["All For One", "Tomura Shigaraki", "Himiko Toga", "Dabi"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0093",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Izuku Midoriya nasceu sem um Quirk.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0094",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o objetivo principal de Edward e Alphonse em 'Fullmetal Alchemist'?",
+    "alternativas": ["Encontrar ouro", "Recuperar seus corpos", "Vingar a mãe", "Dominar o mundo"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0095",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Em qual país se passa 'Fullmetal Alchemist'?",
+    "alternativas": ["Xing", "Briggs", "Amestris", "Ishval"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0096",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do pai de Edward e Alphonse Elric?",
+    "alternativas": ["Roy Mustang", "Scar", "Maes Hughes", "Van Hohenheim"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0097",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "A alquimia em 'Fullmetal Alchemist' segue o princípio da troca equivalente.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0098",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do par romântico de Usagi em 'Sailor Moon'?",
+    "alternativas": ["Motoki Furuhata", "Mamoru Chiba", "Seiya Kou", "Helios"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0099",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da principal vilã da primeira temporada de 'Sailor Moon'?",
+    "alternativas": ["Wiseman", "Galaxia", "Rainha Beryl", "Rainha Nehelenia"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0100",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Sailor Moon é a guardiã do planeta Marte.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0101",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da organização vilã que persegue Ash e Pikachu?",
+    "alternativas": ["Equipe Magma", "Equipe Rocket", "Equipe Aqua", "Equipe Galáctica"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0102",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do professor que entrega o primeiro Pokémon a Ash?",
+    "alternativas": ["Professor Rowan", "Professor Carvalho", "Professor Birch", "Professor Elm"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0103",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Bulbasaur é um Pokémon de quais tipos?",
+    "alternativas": ["Planta e Veneno", "Água e Gelo", "Elétrico e Aço", "Fogo e Voador"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0104",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do Pokémon lendário do tipo Fogo que forma um trio com Articuno e Zapdos?",
+    "alternativas": ["Charizard", "Moltres", "Ho-Oh", "Entei"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0105",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Pikachu é um Pokémon do tipo Fogo.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0106",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Quem fundou o Studio Ghibli ao lado de Hayao Miyazaki?",
+    "alternativas": ["Mamoru Hosoda", "Isao Takahata", "Makoto Shinkai", "Satoshi Kon"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0107",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual filme do Studio Ghibli tem a personagem San e o deus da floresta?",
+    "alternativas": ["Nausicaä", "Princesa Mononoke", "O Castelo Animado", "A Viagem de Chihiro"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0108",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual filme do Studio Ghibli tem Howl e Sophie?",
+    "alternativas": ["O Castelo no Céu", "O Castelo Animado", "O Conto da Princesa Kaguya", "Porco Rosso"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0109",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual filme do Studio Ghibli se passa em uma cidade flutuante chamada Laputa?",
+    "alternativas": ["Porco Rosso", "O Castelo Animado", "Nausicaä", "O Castelo no Céu"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0110",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual filme do Studio Ghibli é sobre um piloto transformado em porco?",
+    "alternativas": ["Kiki", "O Castelo no Céu", "Porco Rosso", "Mononoke"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0111",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual filme do Studio Ghibli retrata dois irmãos durante a Segunda Guerra?",
+    "alternativas": ["Vidas ao Vento", "O Menino e a Garça", "Túmulo dos Vagalumes", "O Conto da Princesa Kaguya"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0112",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual filme do Studio Ghibli tem uma jovem bruxa chamada Kiki?",
+    "alternativas": ["Ponyo", "A Viagem de Chihiro", "O Serviço de Entregas da Kiki", "O Castelo Animado"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0113",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O Studio Ghibli foi fundado em 1990.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0114",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "'A Viagem de Chihiro' foi dirigida por Isao Takahata.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0115",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do pai de Shinji Ikari em 'Neon Genesis Evangelion'?",
+    "alternativas": ["Gendo Ikari", "Kozo Fuyutsuki", "Ryoji Kaji", "Kaworu Nagisa"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0116",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da organização que constrói os Evangelions?",
+    "alternativas": ["SEELE", "Gehirn", "WILLE", "NERV"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0117",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Asuka Langley Soryu pilota o EVA-01.",
+    "alternativas": ["Falso", "Verdadeiro"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0118",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do mundo espiritual onde vivem os shinigamis em 'Bleach'?",
+    "alternativas": ["Hueco Mundo", "Karakura Town", "Las Noches", "Soul Society"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0119",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da espada de Ichigo Kurosaki?",
+    "alternativas": ["Zangetsu", "Hyorinmaru", "Ryujin Jakka", "Senbonzakura"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0120",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da organização que protege a Soul Society?",
+    "alternativas": ["Gotei 13", "NERV", "CCG", "Akatsuki"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0121",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Ichigo Kurosaki é um shinigami substituto.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0122",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do pai de Gon Freecss em 'Hunter x Hunter'?",
+    "alternativas": ["Leorio Paradinight", "Kurapika", "Ging Freecss", "Killua Zoldyck"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0123",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da técnica de aura usada pelos caçadores em 'Hunter x Hunter'?",
+    "alternativas": ["Chakra", "Ki", "Nen", "Reiatsu"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0124",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do vilão principal da saga Chimera Ant em 'Hunter x Hunter'?",
+    "alternativas": ["Neferpitou", "Meruem", "Hisoka", "Chrollo"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0125",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "O Exame de Caçador concede uma licença que permite ao aprovado exercer a profissão.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0126",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da nave da tripulação de Spike em 'Cowboy Bebop'?",
+    "alternativas": ["Swordfish", "Hammerhead", "Red Tail", "Bebop"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0127",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do cão que entra para a tripulação de 'Cowboy Bebop'?",
+    "alternativas": ["Koromaru", "Porthos", "Akamaru", "Ein"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0128",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da caçadora de recompensas parceira de Spike?",
+    "alternativas": ["Ed", "Faye Valentine", "Meifa", "Julia"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0129",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do feiticeiro mestre de Yuji que usa uma venda em 'Jujutsu Kaisen'?",
+    "alternativas": ["Suguru Geto", "Kento Nanami", "Toji Fushiguro", "Satoru Gojo"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0130",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do espírito amaldiçoado mais poderoso selado nos dedos em 'Jujutsu Kaisen'?",
+    "alternativas": ["Mahito", "Jogo", "Hanami", "Sukuna"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0131",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da escola de jujutsu que Yuji frequenta?",
+    "alternativas": ["Escola Técnica de Jujutsu de Tóquio", "Escola de Magia de Mahoutokoro", "Academia U.A.", "Escola de Jujutsu de Kyoto"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0132",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do golpe de Yuji que aplica energia amaldiçoada com atraso?",
+    "alternativas": ["Punho Divergente", "Domain Expansion", "Rasengan", "Black Flash"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0133",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Sukuna é um dos espíritos amaldiçoados mais poderosos de 'Jujutsu Kaisen'.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0134",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do demônio que vive no corpo de Denji em 'Chainsaw Man'?",
+    "alternativas": ["Aki", "Pochita", "Makima", "Power"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0135",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da agente que recruta Denji para a Segurança Pública?",
+    "alternativas": ["Makima", "Kobeni", "Himeno", "Reze"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0136",
+    "categoria": "Animes",
+    "tipo": "verdadeiro_falso",
+    "enunciado": "Denji pode transformar partes do corpo em motosserras.",
+    "alternativas": ["Verdadeiro", "Falso"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0137",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do espião que forma a família Forger em 'Spy x Family'?",
+    "alternativas": ["Sylvia Sherwood", "Loid Forger", "Franky Franklin", "Yuri Briar"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0138",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da filha adotiva de Loid e Yor que pode ler mentes?",
+    "alternativas": ["Becky Blackbell", "Fiona Frost", "Anya Forger", "Yor Forger"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0139",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da companheira de Kirito em 'Sword Art Online'?",
+    "alternativas": ["Sinon", "Asuna", "Leafa", "Lisbeth"],
+    "correta": 1
+  },
+  {
+    "id": "ani-0140",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista de 'Tokyo Ghoul' que se transforma em ghoul?",
+    "alternativas": ["Shuu Tsukiyama", "Rize Kamishiro", "Ken Kaneki", "Touka Kirishima"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0141",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da organização que caça ghouls em 'Tokyo Ghoul'?",
+    "alternativas": ["Akatsuki", "NERV", "CCG", "Gotei 13"],
+    "correta": 2
+  },
+  {
+    "id": "ani-0142",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da protagonista que viaja para o Japão feudal em 'Inuyasha'?",
+    "alternativas": ["Sango", "Kikyo", "Rin", "Kagome Higurashi"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0143",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do meio-irmão de Inuyasha?",
+    "alternativas": ["Sesshomaru", "Miroku", "Naraku", "Koga"],
+    "correta": 0
+  },
+  {
+    "id": "ani-0144",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome do protagonista que usa magia de fogo em 'Fairy Tail'?",
+    "alternativas": ["Wendy Marvell", "Gray Fullbuster", "Erza Scarlet", "Natsu Dragneel"],
+    "correta": 3
+  },
+  {
+    "id": "ani-0145",
+    "categoria": "Animes",
+    "tipo": "multipla_escolha",
+    "enunciado": "Qual é o nome da protagonista que usa magia celestial em 'Fairy Tail'?",
+    "alternativas": ["Juvia Lockser", "Lucy Heartfilia", "Wendy Marvell", "Erza Scarlet"],
+    "correta": 1
   }
 ]
