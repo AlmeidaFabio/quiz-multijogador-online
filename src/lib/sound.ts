@@ -19,20 +19,20 @@ type SoundNote = {
 };
 
 const SOUND_NOTES: Record<SoundKind, SoundNote[]> = {
-  click: [{ frequency: 640, duration: 0.06, type: 'triangle', volume: 0.03 }],
-  pop: [{ frequency: 420, duration: 0.09, type: 'sine', volume: 0.035, slideTo: 760 }],
+  click: [{ frequency: 640, duration: 0.06, type: 'triangle', volume: 0.05 }],
+  pop: [{ frequency: 420, duration: 0.09, type: 'sine', volume: 0.045, slideTo: 760 }],
   correct: [
-    { frequency: 660, duration: 0.12, type: 'triangle', volume: 0.04 },
-    { frequency: 880, duration: 0.14, delay: 0.1, type: 'triangle', volume: 0.035 },
-    { frequency: 1320, duration: 0.18, delay: 0.2, type: 'sine', volume: 0.025 }
+    { frequency: 660, duration: 0.12, type: 'triangle', volume: 0.06 },
+    { frequency: 880, duration: 0.14, delay: 0.1, type: 'triangle', volume: 0.045 },
+    { frequency: 1320, duration: 0.18, delay: 0.2, type: 'sine', volume: 0.035 }
   ],
   wrong: [
-    { frequency: 240, duration: 0.16, type: 'sawtooth', volume: 0.03, slideTo: 150 },
-    { frequency: 170, duration: 0.18, delay: 0.12, type: 'sawtooth', volume: 0.025, slideTo: 110 }
+    { frequency: 240, duration: 0.16, type: 'sawtooth', volume: 0.05, slideTo: 150 },
+    { frequency: 170, duration: 0.18, delay: 0.12, type: 'sawtooth', volume: 0.035, slideTo: 110 }
   ],
-  notice: [{ frequency: 540, duration: 0.09, type: 'sine', volume: 0.03 }],
-  countdown: [{ frequency: 440, duration: 0.08, type: 'square', volume: 0.022 }],
-  tick: [{ frequency: 920, duration: 0.05, type: 'square', volume: 0.022 }],
+  notice: [{ frequency: 540, duration: 0.09, type: 'sine', volume: 0.05 }],
+  countdown: [{ frequency: 440, duration: 0.08, type: 'square', volume: 0.032 }],
+  tick: [{ frequency: 920, duration: 0.05, type: 'square', volume: 0.032 }],
   start: [
     { frequency: 392, duration: 0.1, type: 'sine', volume: 0.035 },
     { frequency: 523.25, duration: 0.1, delay: 0.09, type: 'sine', volume: 0.035 },
@@ -47,8 +47,26 @@ const SOUND_NOTES: Record<SoundKind, SoundNote[]> = {
   ]
 };
 
+const MASTER_GAIN = 8;
+
 export class SoundEngine {
   private context: AudioContext | null = null;
+  private masterGain: GainNode | null = null;
+
+  private ensureOutput(context: AudioContext): GainNode {
+    if (this.masterGain) return this.masterGain;
+    const master = context.createGain();
+    const limiter = context.createDynamicsCompressor();
+    limiter.threshold.value = -3;
+    limiter.knee.value = 6;
+    limiter.ratio.value = 12;
+    limiter.attack.value = 0.003;
+    limiter.release.value = 0.25;
+    master.connect(limiter);
+    limiter.connect(context.destination);
+    this.masterGain = master;
+    return master;
+  }
 
   play(kind: SoundKind, volume = 1): void {
     if (volume <= 0) return;
@@ -63,6 +81,8 @@ export class SoundEngine {
     if (context.state === 'suspended') {
       void context.resume();
     }
+    const output = this.ensureOutput(context);
+    output.gain.setValueAtTime(level * MASTER_GAIN, context.currentTime);
 
     const startAt = context.currentTime + 0.01;
     for (const note of SOUND_NOTES[kind]) {
@@ -76,10 +96,10 @@ export class SoundEngine {
         oscillator.frequency.exponentialRampToValueAtTime(note.slideTo, noteEnd);
       }
       gainNode.gain.setValueAtTime(0.0001, noteStart);
-      gainNode.gain.exponentialRampToValueAtTime(Math.max(0.0001, (note.volume ?? 0.03) * level), noteStart + 0.012);
+      gainNode.gain.exponentialRampToValueAtTime(Math.max(0.0001, note.volume ?? 0.03), noteStart + 0.012);
       gainNode.gain.exponentialRampToValueAtTime(0.0001, noteEnd);
       oscillator.connect(gainNode);
-      gainNode.connect(context.destination);
+      gainNode.connect(output);
       oscillator.start(noteStart);
       oscillator.stop(noteEnd + 0.02);
     }
