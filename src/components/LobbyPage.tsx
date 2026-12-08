@@ -12,7 +12,7 @@ type LobbyPageProps = {
   onStartGame: () => void;
 };
 
-export function LobbyPage({ room, maxPlayers, isMaster, playerId, inviteLink, notice, onCopyInvite, onStartGame }: LobbyPageProps) {
+export function LobbyPage({ room, isMaster, playerId, inviteLink, notice, onCopyInvite, onStartGame }: LobbyPageProps) {
   return (
     <div className="center-panel game-panel">
       <div className="card lobby-card">
@@ -25,7 +25,6 @@ export function LobbyPage({ room, maxPlayers, isMaster, playerId, inviteLink, no
             </div>
             <p className="muted">A partida começa quando o mestre der o sinal.</p>
           </div>
-          <div className="player-count"><strong>{room.playerCount}/{maxPlayers}</strong><span>{room.playerCount === 1 ? 'jogador' : 'jogadores'}</span></div>
         </div>
         {isMaster && <div className="invite-box">
           <div><span className="field-label">LINK DE CONVITE</span><a href={inviteLink}>{inviteLink}</a></div>
@@ -43,7 +42,6 @@ export function LobbyPage({ room, maxPlayers, isMaster, playerId, inviteLink, no
         {isMaster
           ? <button className="button button-primary button-wide" onClick={onStartGame}>Começar partida <span>→</span></button>
           : <div className="waiting-note"><span className="pulse-dot" /> Aguardando o mestre iniciar...</div>}
-        <p className="form-hint">{room.questionCount} perguntas · {room.timePerQuestionSeconds} segundos cada</p>
       </div>
     </div>
   );

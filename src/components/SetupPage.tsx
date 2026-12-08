@@ -60,17 +60,11 @@ export function SetupPage({
         <div className="config-step" aria-label="Etapa 2 de 2">
           <span className="config-step-done">1</span><i /><span className="config-step-current">2</span>
         </div>
-        <p className="eyebrow">ETAPA 2 DE 2</p>
         <h1>Configure sua sala</h1>
         <p className="config-intro">Escolha as categorias, o ritmo e prepare a partida para sua turma.</p>
       </div>
       <form className="card setup-card" onSubmit={onSubmit}>
         <div className="card-heading">
-          <div>
-            <p className="eyebrow">NOVA PARTIDA</p>
-            <h2>Monte seu quiz</h2>
-            <p className="setup-subtitle">Leva menos de um minuto para preparar.</p>
-          </div>
           <span className="heading-icon" aria-hidden="true">✦</span>
         </div>
         <div className="setup-field">
@@ -86,12 +80,10 @@ export function SetupPage({
             placeholder="Ex.: Fabi"
             disabled={isCreatingRoom}
           />
-          <p className="field-help">De 2 a 20 caracteres. Você também participa da partida.</p>
         </div>
         <div className="setup-field">
           <span className="field-label" id="setup-avatar-label">Escolha seu avatar</span>
           <AvatarPicker value={avatar} onChange={onAvatarChange} labelId="setup-avatar-label" photoUrl={accountPhotoUrl} />
-          <p className="field-help">Ele aparece no lobby, no pódio e no ranking.</p>
         </div>
         <fieldset className="category-field" disabled={isCreatingRoom} aria-describedby="category-help">
           <legend className="field-label">
@@ -132,7 +124,7 @@ export function SetupPage({
           <span className="summary-icon" aria-hidden="true">✦</span>
           <span>
             <strong>{questionCount || '—'} perguntas · {timePerQuestionSeconds}s cada</strong>
-            <small>{categories.length ? `${categories.length} categoria${categories.length === 1 ? '' : 's'} na partida` : 'Nenhuma categoria selecionada'}</small>
+            <small>{categories.length ? `${categories.length} categoria${categories.length === 1 ? '' : 's'}` : 'Nenhuma categoria selecionada'}</small>
           </span>
         </div>
         {selectedCount > 0 && questionCount > selectedCount && (
@@ -152,7 +144,7 @@ export function SetupPage({
             <button className="button button-secondary" type="button" onClick={onDismissQueue}>Agora não</button>
           </div>
         </div>}
-        <p className="setup-footnote">Até {config?.limits.maxPlayersPerRoom ?? 500} pessoas · Login necessário para criar</p>
+        <p className="setup-footnote">Até {config?.limits.maxPlayersPerRoom ?? 500} pessoas</p>
       </form>
     </div>
   );

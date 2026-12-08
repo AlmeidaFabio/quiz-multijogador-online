@@ -11,7 +11,7 @@ type RankingPageProps = {
   onEndGame: () => void;
 };
 
-export function RankingPage({ ranking, playerId, isMaster, room, onEndGame }: RankingPageProps) {
+export function RankingPage({ ranking, playerId, isMaster, onEndGame }: RankingPageProps) {
   const maxPoints = Math.max(1, ...ranking.map((player) => player.points));
   const currentPlayer = ranking.find((player) => player.id === playerId);
 
@@ -36,9 +36,6 @@ export function RankingPage({ ranking, playerId, isMaster, room, onEndGame }: Ra
           <span className="trophy" aria-hidden="true">🏆</span>
           <p className="eyebrow">FIM DE JOGO</p>
           <h1>Esse é o pódio!</h1>
-          <p className="ranking-subtitle">
-            {ranking.length} jogador{ranking.length === 1 ? '' : 'es'} · {room?.questionCount ?? '—'} perguntas · {room?.timePerQuestionSeconds ?? '—'}s cada
-          </p>
         </div>
         {currentPlayer && (
           <p className={`ranking-you ${currentPlayer.position === 1 ? 'is-winner' : ''}`}>
