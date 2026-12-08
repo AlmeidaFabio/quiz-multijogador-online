@@ -110,7 +110,6 @@ export default function App() {
       <AppHeader
         theme={presentation.settings.theme}
         soundEnabled={presentation.settings.soundEnabled}
-        motionEnabled={presentation.settings.motionEnabled}
         isThemeMenuOpen={isThemeMenuOpen}
         authUser={auth.user}
         authEnabled={auth.enabled}
@@ -118,7 +117,6 @@ export default function App() {
         onToggleThemeMenu={() => setIsThemeMenuOpen((open) => !open)}
         onSelectTheme={handleSelectTheme}
         onToggleSound={presentation.toggleSound}
-        onToggleMotion={presentation.toggleMotion}
         onLogin={handleLogin}
         onLogout={() => void handleLogout()}
       />

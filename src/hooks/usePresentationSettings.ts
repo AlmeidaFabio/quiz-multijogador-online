@@ -16,7 +16,6 @@ export function usePresentationSettings() {
   useEffect(() => {
     window.localStorage.setItem(PRESENTATION_STORAGE_KEY, JSON.stringify(settings));
     document.body.dataset.theme = settings.theme;
-    document.body.dataset.motion = settings.motionEnabled ? 'enabled' : 'reduced';
   }, [settings]);
 
   const selectTheme = useCallback((theme: PresentationTheme) => {
@@ -29,10 +28,5 @@ export function usePresentationSettings() {
     setSettings((current) => ({ ...current, soundEnabled: !current.soundEnabled }));
   }, [playSound]);
 
-  const toggleMotion = useCallback(() => {
-    playSound('click');
-    setSettings((current) => ({ ...current, motionEnabled: !current.motionEnabled }));
-  }, [playSound]);
-
-  return { settings, playSound, selectTheme, toggleSound, toggleMotion };
+  return { settings, playSound, selectTheme, toggleSound };
 }

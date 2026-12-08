@@ -44,19 +44,6 @@ export function SoundIcon({ enabled }: { enabled: boolean }) {
   );
 }
 
-export function MotionIcon({ enabled }: { enabled: boolean }) {
-  return enabled ? (
-    <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
-      <path d="M13.4 2 4.8 13.2h5.3L9.8 22l8.8-11.2h-5.4L13.4 2Z" />
-    </svg>
-  ) : (
-    <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
-      <rect x="6.5" y="5" width="4" height="14" rx="1.4" />
-      <rect x="13.5" y="5" width="4" height="14" rx="1.4" />
-    </svg>
-  );
-}
-
 export function UserIcon() {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">

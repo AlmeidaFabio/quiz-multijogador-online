@@ -2,12 +2,11 @@ import { THEME_OPTIONS } from '../config/presentation.ts';
 import type { AuthUser } from '../auth/useAuth.ts';
 import type { PresentationTheme } from '../types.ts';
 import { AccountMenu } from './AccountMenu.tsx';
-import { MotionIcon, SoundIcon, ThemeIcon } from './icons.tsx';
+import { SoundIcon, ThemeIcon } from './icons.tsx';
 
 type AppHeaderProps = {
   theme: PresentationTheme;
   soundEnabled: boolean;
-  motionEnabled: boolean;
   isThemeMenuOpen: boolean;
   authUser: AuthUser | null;
   authEnabled: boolean;
@@ -15,7 +14,6 @@ type AppHeaderProps = {
   onToggleThemeMenu: () => void;
   onSelectTheme: (theme: PresentationTheme) => void;
   onToggleSound: () => void;
-  onToggleMotion: () => void;
   onLogin: () => void;
   onLogout: () => void;
 };
@@ -23,7 +21,6 @@ type AppHeaderProps = {
 export function AppHeader({
   theme,
   soundEnabled,
-  motionEnabled,
   isThemeMenuOpen,
   authUser,
   authEnabled,
@@ -31,7 +28,6 @@ export function AppHeader({
   onToggleThemeMenu,
   onSelectTheme,
   onToggleSound,
-  onToggleMotion,
   onLogin,
   onLogout
 }: AppHeaderProps) {
@@ -81,16 +77,6 @@ export function AppHeader({
           onClick={onToggleSound}
         >
           <SoundIcon enabled={soundEnabled} /><span>Sons</span>
-        </button>
-        <button
-          type="button"
-          className="settings-toggle"
-          aria-pressed={motionEnabled}
-          aria-label={motionEnabled ? 'Reduzir animações' : 'Ativar animações'}
-          title={motionEnabled ? 'Reduzir animações' : 'Ativar animações'}
-          onClick={onToggleMotion}
-        >
-          <MotionIcon enabled={motionEnabled} /><span>Animações</span>
         </button>
       </div>
     </header>

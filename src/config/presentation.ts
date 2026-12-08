@@ -4,8 +4,7 @@ export const PRESENTATION_STORAGE_KEY = 'quiz-presentation-settings';
 
 export const DEFAULT_PRESENTATION_SETTINGS: PresentationSettings = {
   theme: 'neon',
-  soundEnabled: true,
-  motionEnabled: true
+  soundEnabled: true
 };
 
 export const THEME_OPTIONS: Array<{ value: PresentationTheme; label: string }> = [
@@ -25,8 +24,7 @@ export function readPresentationSettings(): PresentationSettings {
     const settings = value as Partial<PresentationSettings>;
     return {
       theme: isPresentationTheme(settings.theme) ? settings.theme : DEFAULT_PRESENTATION_SETTINGS.theme,
-      soundEnabled: settings.soundEnabled !== false,
-      motionEnabled: settings.motionEnabled !== false
+      soundEnabled: settings.soundEnabled !== false
     };
   } catch {
     return DEFAULT_PRESENTATION_SETTINGS;

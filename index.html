@@ -12,10 +12,8 @@
         const saved = JSON.parse(window.localStorage.getItem('quiz-presentation-settings') || 'null');
         const themes = ['classic', 'midnight', 'neon'];
         document.body.dataset.theme = saved && themes.includes(saved.theme) ? saved.theme : 'neon';
-        document.body.dataset.motion = saved && saved.motionEnabled === false ? 'reduced' : 'enabled';
       } catch {
         document.body.dataset.theme = 'neon';
-        document.body.dataset.motion = 'enabled';
       }
     </script>
     <div id="root"></div>

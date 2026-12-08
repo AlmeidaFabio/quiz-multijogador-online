@@ -27,7 +27,7 @@ O Quiz Interativo Multijogador permite criar salas para jogar com outras pessoas
 - Fila FIFO para criação de salas quando o limite de salas simultâneas é atingido.
 - Redis para compartilhar partidas e eventos entre instâncias; modo em memória para desenvolvimento local.
 - Temas Clássico, Noite e Neon (Neon é o padrão), selecionados por ícones e salvos no navegador.
-- Sons sintetizados e animações de jogo, com controles de som e de movimento.
+- Sons sintetizados e animações de jogo, com controle de som.
 - Respostas por toque ou pelas teclas A–D no desktop.
 - Interface responsiva e controle de sons.
 

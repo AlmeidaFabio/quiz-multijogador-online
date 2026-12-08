@@ -126,13 +126,6 @@ a { color: inherit; }
   100% { opacity: 0; transform: translate3d(0, 820px, 0) rotate(calc(var(--rotate) + 620deg)); }
 }
 
-body[data-motion='reduced'] *,
-body[data-motion='reduced'] *::before,
-body[data-motion='reduced'] *::after {
-  animation: none !important;
-  transition: none !important;
-  scroll-behavior: auto !important;
-}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.001ms !important;
